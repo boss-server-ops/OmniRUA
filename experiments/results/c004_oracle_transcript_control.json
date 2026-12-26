@@ -1,0 +1,44 @@
+{
+  "experiment": "c004_oracle_transcript_control",
+  "ckpt": "p3b_audio_27b_stage01_bilingual_v3b",
+  "gpu": "NVIDIA H20F",
+  "split_counts": {
+    "en_robot": {
+      "n_pos": 44,
+      "n_neg": 32,
+      "n_with_oracle_transcript": 0
+    },
+    "zh_robot": {
+      "n_pos": 20,
+      "n_neg": 10
+    },
+    "zh_xiangqi": {
+      "n_pos": 32,
+      "n_neg": 16
+    }
+  },
+  "oracle_text_to_27b": {
+    "en_robot": {
+      "available": false,
+      "reason": "val_audio_mon.json stores only <audio> placeholders and ground-truth assistant responses without separate human speech transcript text.",
+      "n_pos": 44,
+      "n_neg": 32
+    },
+    "zh_robot": {
+      "rec_pct": 100.0,
+      "fpr_pct": 0.0,
+      "kw_pct": 100.0,
+      "n_pos": 20,
+      "n_neg": 10,
+      "note": "Identical upper bound for both Clean & 10 dB splits (zero ASR error)."
+    },
+    "zh_xiangqi": {
+      "rec_pct": 100.0,
+      "fpr_pct": 0.0,
+      "kw_pct": 75.0,
+      "n_pos": 32,
+      "n_neg": 16,
+      "note": "Identical upper bound for both Clean & 10 dB splits (zero ASR error)."
+    }
+  }
+}

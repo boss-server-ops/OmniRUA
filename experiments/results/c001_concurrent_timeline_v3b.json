@@ -1,0 +1,116 @@
+{
+  "experiment": "c001_concurrent_timeline_v3b",
+  "gpu": "NVIDIA H20F",
+  "models": {
+    "uniduplex_9b_bilingual_v3b": {
+      "model_size": "9b",
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v3b",
+      "n_trials": 50,
+      "context_tokens_T_ctx": 1280,
+      "query_tokens_T_q": 37,
+      "stages_ms": {
+        "t0_to_t1_acoustic_wakeup_gate": {
+          "p50": 9.51,
+          "p95": 10.45,
+          "mean": 9.33,
+          "max": 13.24
+        },
+        "t1_to_t2_audio_ee_semantic_confirm": {
+          "p50": 39.28,
+          "p95": 42.17,
+          "mean": 37.82,
+          "max": 57.75
+        },
+        "t2_to_t3_backfill_cuda_event_barrier": {
+          "p50": 0.01,
+          "p95": 0.02,
+          "mean": 0.01,
+          "max": 0.03
+        },
+        "t3_to_t4_deep_pass_ttft": {
+          "p50": 62.91,
+          "p95": 65.58,
+          "mean": 60.47,
+          "max": 102.7
+        },
+        "t0_to_t4_total_interrupt_to_first_token": {
+          "p50": 111.79,
+          "p95": 118.75,
+          "mean": 107.64,
+          "max": 152.07
+        }
+      },
+      "vision_fast_exit_hz": {
+        "calm_ms": {
+          "p50": 31.85,
+          "p95": 34.52,
+          "mean": 32.92,
+          "max": 67.53
+        },
+        "calm_hz_p50": 31.4,
+        "concurrent_with_backfill_ms": {
+          "p50": 27.0,
+          "p95": 45.23,
+          "mean": 29.75,
+          "max": 51.35
+        },
+        "concurrent_with_backfill_hz_p50": 37.04
+      }
+    },
+    "uniduplex_27b_bilingual_v3b": {
+      "model_size": "27b",
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v3b",
+      "n_trials": 50,
+      "context_tokens_T_ctx": 1280,
+      "query_tokens_T_q": 37,
+      "stages_ms": {
+        "t0_to_t1_acoustic_wakeup_gate": {
+          "p50": 9.81,
+          "p95": 10.52,
+          "mean": 10.41,
+          "max": 56.43
+        },
+        "t1_to_t2_audio_ee_semantic_confirm": {
+          "p50": 61.73,
+          "p95": 63.27,
+          "mean": 60.4,
+          "max": 124.24
+        },
+        "t2_to_t3_backfill_cuda_event_barrier": {
+          "p50": 0.01,
+          "p95": 0.02,
+          "mean": 0.01,
+          "max": 0.03
+        },
+        "t3_to_t4_deep_pass_ttft": {
+          "p50": 124.44,
+          "p95": 177.04,
+          "mean": 121.79,
+          "max": 186.55
+        },
+        "t0_to_t4_total_interrupt_to_first_token": {
+          "p50": 196.13,
+          "p95": 250.08,
+          "mean": 192.61,
+          "max": 259.54
+        }
+      },
+      "vision_fast_exit_hz": {
+        "calm_ms": {
+          "p50": 47.76,
+          "p95": 49.1,
+          "mean": 48.04,
+          "max": 72.45
+        },
+        "calm_hz_p50": 20.94,
+        "concurrent_with_backfill_ms": {
+          "p50": 48.77,
+          "p95": 117.22,
+          "mean": 56.66,
+          "max": 118.68
+        },
+        "concurrent_with_backfill_hz_p50": 20.5
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "experiment": "v3b_audio_timing_vram",
+  "gpu": "NVIDIA H20F",
+  "models": {
+    "uniduplex_9b_bilingual_v3b": {
+      "tag": "uniduplex_9b_bilingual_v3b",
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v3b",
+      "exit_layer": 20,
+      "lora_r": 32,
+      "lora_alpha": 64.0,
+      "lora_num_modules": 80,
+      "lora_params_m": 23.59,
+      "bridge_params_m": 140.87,
+      "zero_reg_max_abs_diff": 0.0,
+      "audio_gate_0_5s_latency": {
+        "warmup_trials": 20,
+        "timed_trials": 100,
+        "gpu_ms_median": 8.85,
+        "gpu_ms_mean": 8.9,
+        "gpu_ms_p95": 9.03,
+        "e2e_ms_median": 9.77,
+        "e2e_ms_mean": 9.78,
+        "e2e_ms_p95": 9.92,
+        "tower_plus_ctc_bridge_gpu_ms_median": 10.93,
+        "tower_plus_ctc_bridge_gpu_ms_mean": 11.19
+      },
+      "vram_breakdown": {
+        "vlm_bf16_measured_gb": 17.53,
+        "audio_tower_bf16_gb": 1.21,
+        "ctc_bridge_fp32_mb": 537.4,
+        "ctc_bridge_bf16_mb": 268.7,
+        "lora_r32_fp32_mb": 90.0,
+        "lora_r32_bf16_mb": 45.0,
+        "ee_and_fast_aud_heads_mb": 16.1,
+        "full_unified_bf16_measured_alloc_gb": 20.02,
+        "full_unified_bf16_measured_peak_gb": 20.18,
+        "full_unified_bf16_analytical_fp32_aux_gb": 19.36,
+        "full_unified_bf16_analytical_bf16_aux_gb": 19.06,
+        "vlm_w4_nf4_g64_packed_gb": 7.96,
+        "full_unified_w4_nf4_g64_fp32_aux_gb": 9.79,
+        "full_unified_w4_nf4_g64_bf16_aux_gb": 9.49
+      },
+      "inference_latency_m0_vs_m1_r32": {
+        "m0_base_audio_off": {
+          "fast_exit_ms_median": 33.16,
+          "fast_exit_ms_mean": 35.18,
+          "fast_exit_hz_median": 30.16,
+          "deep_pass_ms_tok_median": 30.76,
+          "deep_pass_ms_tok_mean": 31.5
+        },
+        "m1_audio_on_r32_fp32_lora": {
+          "fast_exit_ms_median": 28.72,
+          "fast_exit_ms_mean": 30.26,
+          "fast_exit_hz_median": 34.82,
+          "deep_pass_ms_tok_median": 37.29,
+          "deep_pass_ms_tok_mean": 37.32
+        },
+        "m1_audio_on_r32_bf16_lora": {
+          "fast_exit_ms_median": 28.07,
+          "fast_exit_ms_mean": 28.08,
+          "fast_exit_hz_median": 35.62,
+          "deep_pass_ms_tok_median": 36.84,
+          "deep_pass_ms_tok_mean": 37.95
+        },
+        "delta_fast_exit_bf16_ms": -5.09,
+        "delta_deep_pass_bf16_ms_tok": 6.08,
+        "delta_fast_exit_fp32_ms": -4.44,
+        "delta_deep_pass_fp32_ms_tok": 6.53
+      }
+    },
+    "uniduplex_27b_bilingual_v3b": {
+      "tag": "uniduplex_27b_bilingual_v3b",
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v3b",
+      "exit_layer": 32,
+      "lora_r": 32,
+      "lora_alpha": 64.0,
+      "lora_num_modules": 160,
+      "lora_params_m": 61.87,
+      "bridge_params_m": 144.02,
+      "zero_reg_max_abs_diff": 0.0,
+      "audio_gate_0_5s_latency": {
+        "warmup_trials": 20,
+        "timed_trials": 100,
+        "gpu_ms_median": 8.66,
+        "gpu_ms_mean": 8.76,
+        "gpu_ms_p95": 9.65,
+        "e2e_ms_median": 9.63,
+        "e2e_ms_mean": 9.65,
+        "e2e_ms_p95": 9.77,
+        "tower_plus_ctc_bridge_gpu_ms_median": 10.85,
+        "tower_plus_ctc_bridge_gpu_ms_mean": 10.84
+      },
+      "vram_breakdown": {
+        "vlm_bf16_measured_gb": 50.96,
+        "audio_tower_bf16_gb": 1.21,
+        "ctc_bridge_fp32_mb": 549.4,
+        "ctc_bridge_bf16_mb": 274.7,
+        "lora_r32_fp32_mb": 236.0,
+        "lora_r32_bf16_mb": 118.0,
+        "ee_and_fast_aud_heads_mb": 19.1,
+        "full_unified_bf16_measured_alloc_gb": 53.76,
+        "full_unified_bf16_measured_peak_gb": 54.13,
+        "full_unified_bf16_analytical_fp32_aux_gb": 52.95,
+        "full_unified_bf16_analytical_bf16_aux_gb": 52.56,
+        "vlm_w4_nf4_g64_packed_gb": 17.28,
+        "full_unified_w4_nf4_g64_fp32_aux_gb": 19.27,
+        "full_unified_w4_nf4_g64_bf16_aux_gb": 18.89
+      },
+      "inference_latency_m0_vs_m1_r32": {
+        "m0_base_audio_off": {
+          "fast_exit_ms_median": 44.21,
+          "fast_exit_ms_mean": 46.8,
+          "fast_exit_hz_median": 22.62,
+          "deep_pass_ms_tok_median": 60.75,
+          "deep_pass_ms_tok_mean": 62.46
+        },
+        "m1_audio_on_r32_fp32_lora": {
+          "fast_exit_ms_median": 58.76,
+          "fast_exit_ms_mean": 61.25,
+          "fast_exit_hz_median": 17.02,
+          "deep_pass_ms_tok_median": 72.29,
+          "deep_pass_ms_tok_mean": 80.5
+        },
+        "m1_audio_on_r32_bf16_lora": {
+          "fast_exit_ms_median": 44.65,
+          "fast_exit_ms_mean": 47.76,
+          "fast_exit_hz_median": 22.39,
+          "deep_pass_ms_tok_median": 70.49,
+          "deep_pass_ms_tok_mean": 77.98
+        },
+        "delta_fast_exit_bf16_ms": 0.44,
+        "delta_deep_pass_bf16_ms_tok": 9.74,
+        "delta_fast_exit_fp32_ms": 14.55,
+        "delta_deep_pass_fp32_ms_tok": 11.54
+      }
+    }
+  }
+}

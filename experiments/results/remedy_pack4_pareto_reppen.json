@@ -1,0 +1,115 @@
+{
+  "gpu": "NVIDIA H20F",
+  "quant_pkgs": {
+    "bitsandbytes": "unavailable (No module named 'bitsandbytes')",
+    "torchao": "unavailable (No module named 'torchao')",
+    "autoawq": "unavailable (No module named 'autoawq')",
+    "gptqmodel": "unavailable (No module named 'gptqmodel')"
+  },
+  "configs": {
+    "9B_BF16": {
+      "tag": "9B_BF16",
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v2",
+      "vram_gb": 17.53,
+      "gear1_llm_ms": 29.02,
+      "gear1_llm_hz": 34.5,
+      "gear2_ms_tok": 35.5,
+      "by_rep_penalty": {
+        "1.00": {
+          "n": 96,
+          "xml_pct": 100.0,
+          "ast_pct": 83.33,
+          "som_pct": 84.38,
+          "trunc_pct": 15.62,
+          "avg_tokens": 462.0
+        },
+        "1.05": {
+          "n": 96,
+          "xml_pct": 100.0,
+          "ast_pct": 92.71,
+          "som_pct": 92.71,
+          "trunc_pct": 7.29,
+          "avg_tokens": 409.5
+        }
+      }
+    },
+    "9B_NF4": {
+      "tag": "9B_NF4",
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v2",
+      "vram_gb": 7.96,
+      "gear1_llm_ms": 33.12,
+      "gear1_llm_hz": 30.2,
+      "gear2_ms_tok": 38.88,
+      "by_rep_penalty": {
+        "1.00": {
+          "n": 96,
+          "xml_pct": 100.0,
+          "ast_pct": 92.71,
+          "som_pct": 92.71,
+          "trunc_pct": 7.29,
+          "avg_tokens": 257.5
+        },
+        "1.05": {
+          "n": 96,
+          "xml_pct": 100.0,
+          "ast_pct": 98.96,
+          "som_pct": 97.92,
+          "trunc_pct": 1.04,
+          "avg_tokens": 206.4
+        }
+      }
+    },
+    "27B_BF16": {
+      "tag": "27B_BF16",
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v2",
+      "vram_gb": 50.96,
+      "gear1_llm_ms": 46.67,
+      "gear1_llm_hz": 21.4,
+      "gear2_ms_tok": 67.03,
+      "by_rep_penalty": {
+        "1.00": {
+          "n": 96,
+          "xml_pct": 100.0,
+          "ast_pct": 89.58,
+          "som_pct": 88.54,
+          "trunc_pct": 10.42,
+          "avg_tokens": 358.8
+        },
+        "1.05": {
+          "n": 96,
+          "xml_pct": 100.0,
+          "ast_pct": 91.67,
+          "som_pct": 90.62,
+          "trunc_pct": 8.33,
+          "avg_tokens": 342.6
+        }
+      }
+    },
+    "27B_NF4": {
+      "tag": "27B_NF4",
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v2",
+      "vram_gb": 17.28,
+      "gear1_llm_ms": 46.37,
+      "gear1_llm_hz": 21.6,
+      "gear2_ms_tok": 67.99,
+      "by_rep_penalty": {
+        "1.00": {
+          "n": 96,
+          "xml_pct": 100.0,
+          "ast_pct": 97.92,
+          "som_pct": 97.92,
+          "trunc_pct": 2.08,
+          "avg_tokens": 195.5
+        },
+        "1.05": {
+          "n": 96,
+          "xml_pct": 100.0,
+          "ast_pct": 100.0,
+          "som_pct": 98.96,
+          "trunc_pct": 0.0,
+          "avg_tokens": 155.9
+        }
+      }
+    }
+  }
+}

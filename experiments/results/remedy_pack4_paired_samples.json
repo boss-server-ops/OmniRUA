@@ -1,0 +1,1931 @@
+{
+  "experiment": "remedy_pack4_paired_samples",
+  "models": {
+    "uniduplex_27b_bilingual_v3b": {
+      "model_size": "27b",
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v3b",
+      "greedy_rp105_1024_10paired": [
+        {
+          "idx": 4,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": true,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(374, 704, snap=False, som_id=2)\nrobot.goto(p0, dx=-0.343, dy=+0.100, dz=+0.158, pitch=60, yaw=-102, roll=20)\nrobot.goto(p0, dx=-0.338, dy=+0.098, dz=+0.168, pitch=74, yaw=-80, roll=39)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=-58, roll=59)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=-35, roll=80)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=-12, roll=101)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=11, roll=122)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=34, roll=143)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=57, roll=164)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=79, roll=185)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=102, roll=206)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=125, roll=227)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=148, roll=248)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=171, roll=269)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=194, roll=290)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=216, roll=311)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=239, roll=332)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=262, roll=353)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=285, roll=14)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=307, roll=35)\nrobot.goto(p0, dx=-0.338, dy=+0.100, dz=+0.168, pitch=88, yaw=330, roll=56)\nrobot.goto(p0, dx=-0.338, dy=+0.10"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 190,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "p0 = live.unproject(374, 704, dd=0.014, snap=True, som_id=2)\nrobot.goto(p0, dx=-0.040, dy=+0.015, dz=+0.245, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.310, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.010, dy=+0.010, dz=+0.310, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(374, 704, dd=0.014, snap=True, som_id=2)\nrobot.goto(p0, dx=-0.040, dy=+0.015, dz=+0.245, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.310, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.010, dy=+0.010, dz=+0.310, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 6,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": false,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(731, 583, dd=0.014, snap=True, som_id=9)\nrobot.goto(p0, dx=+0.308, dy=-0.411, dz=+0.130, pitch=60, yaw=98, roll=-177)\nrobot.goto(p0, dx=+0.220, dy=-0.164, dz=+0.120, pitch=75, yaw=110, roll=-162)\nrobot.goto(p0, dx=+0.104, dy=-0.037, dz=+0.082, pitch=81, yaw=122, roll=-141)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(35)\nrobot.goto(p0, dx=+0.024, dy=-0.018, dz=+0.338, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.098, dy=+0.012, dz=+0.348, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=-177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=-177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=-177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=-177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=-177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=-177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100, roll=-177)\nrobot.goto(p0, dx=+0.100, dy=+0.012, dz=+0.348, pitch=60, yaw=100"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 189,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              6
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "p0 = live.unproject(557, 681, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=-0.040, dy=-0.010, dz=+0.180, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.155, dy=+0.015, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(557, 681, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=-0.040, dy=-0.010, dz=+0.180, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.155, dy=+0.015, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 10,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": false,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(353, 838, snap=False, som_id=3)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.102, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.060, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+0.577, pitch=30, yaw=-153, roll=20)\nrobot.goto(p0, dx=-0.089, dy=+0.309, dz=+"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 207,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              7
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "p0 = live.unproject(700, 778, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=-0.014, dy=-0.010, dz=+0.211, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.007, dy=+0.001, dz=+0.111, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.001, dy=+0.001, dz=+0.095, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(700, 778, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=-0.014, dy=-0.010, dz=+0.211, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.007, dy=+0.001, dz=+0.111, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.001, dy=+0.001, dz=+0.095, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 12,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": true,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=+0.031, dy=-0.329, dz=+0.100, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dy=-0.239, dz=+0.248, pitch=64, yaw=87, roll=-7)\nrobot.goto(p0, dx=+0.018, dy=-0.240, dz=+0.338, pitch=40, yaw=90, roll=-12)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=15, yaw=90, roll=-15)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=-18)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=-15)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=-12)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=-7)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=0)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=12)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=15)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=18)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=15)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=12)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=7)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=0)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=-12)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=-15)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=-18)\nrobot.goto(p0, dx=+0.030, dy=-0.240, dz=+0.338, pitch=0, yaw=90, roll=-15)\nrobot.goto(p0, dx=+0.0"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 116,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 4,
+            "comment_lines": 0,
+            "api_calls": 4,
+            "motion_calls": 3,
+            "code": "p0 = live.unproject(502, 766, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.040, dy=-0.015, dz=+0.179, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(150)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(502, 766, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.040, dy=-0.015, dz=+0.179, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(150)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 15,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": true,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=-0.030, dy=-0.035, dz=+0.259, pitch=72, yaw=104, roll=-102)\nrobot.goto(p0, dz=+0.124, pitch=90, yaw=153, roll=0)\nrobot.goto(p0, pitch=90, yaw=153, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dy=-0.010, dz=+0.043, pitch=90, yaw=153, roll=0)\nrobot.goto(p0, dz=+0.146, pitch=89, yaw=153, roll=0)\nrobot.goto(p0, dx=-0.080, dy=+0.075, dz=+0.170, pitch=86, yaw=153, roll=0)\nrobot.goto(p0, dx=-0.119, dy=+0.112, dz=+0.208, pitch=86, yaw=153, roll=0)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=0)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=1)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=2)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=3)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=4)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=5)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=6)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=7)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=8)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=9)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=10)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=11)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=12)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=13)\nrobot.goto(p0, dx=-0.120, dy=+0.112, dz=+0.250, pitch=86, yaw=153, roll=14)"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 233,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              7
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 7,
+            "comment_lines": 0,
+            "api_calls": 7,
+            "motion_calls": 6,
+            "code": "p0 = live.unproject(554, 761, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=-0.040, dy=-0.015, dz=+0.210, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.130, dy=-0.010, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=+0.130, dy=-0.010, dz=+0.095, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(554, 761, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=-0.040, dy=-0.015, dz=+0.210, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.130, dy=-0.010, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=+0.130, dy=-0.010, dz=+0.095, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 1,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 206,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              1
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(356, 840, snap=False, som_id=1)\nrobot.goto(p0, dx=-0.083, dy=+0.322, dz=+0.140, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.038, dy=+0.294, dz=+0.292, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.038, dy=+0.294, dz=+0.076, pitch=88, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(356, 840, snap=False, som_id=1)\nrobot.goto(p0, dx=-0.083, dy=+0.322, dz=+0.140, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.038, dy=+0.294, dz=+0.292, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.038, dy=+0.294, dz=+0.076, pitch=88, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 503,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              1
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 13,
+            "comment_lines": 0,
+            "api_calls": 13,
+            "motion_calls": 12,
+            "code": "p0 = live.unproject(356, 840, dd=0.014, snap=True, som_id=1)\nrobot.goto(p0, dx=-0.040, dy=+0.015, dz=+0.219, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(356, 840, dd=0.014, snap=True, som_id=1)\nrobot.goto(p0, dx=-0.040, dy=+0.015, dz=+0.219, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.015, dy=-0.015, dz=+0.140, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 16,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 334,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 10,
+            "comment_lines": 0,
+            "api_calls": 10,
+            "motion_calls": 9,
+            "code": "p0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.023, dy=-0.051, dz=+0.318, pitch=80, yaw=105, roll=0)\nrobot.goto(p0, dz=+0.184, pitch=90, yaw=105, roll=0)\nrobot.goto(p0, pitch=90, yaw=105, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.181, pitch=90, yaw=105, roll=0)\nrobot.goto(p0, dx=-0.100, dy=-0.132, dz=+0.248, pitch=90, yaw=105, roll=0)\nrobot.goto(p0, dx=-0.139, dy=-0.210, dz=+0.274, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.139, dy=-0.210, dz=+0.033, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.023, dy=-0.051, dz=+0.318, pitch=80, yaw=105, roll=0)\nrobot.goto(p0, dz=+0.184, pitch=90, yaw=105, roll=0)\nrobot.goto(p0, pitch=90, yaw=105, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.181, pitch=90, yaw=105, roll=0)\nrobot.goto(p0, dx=-0.100, dy=-0.132, dz=+0.248, pitch=90, yaw=105, roll=0)\nrobot.goto(p0, dx=-0.139, dy=-0.210, dz=+0.274, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.139, dy=-0.210, dz=+0.033, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 182,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 7,
+            "comment_lines": 0,
+            "api_calls": 7,
+            "motion_calls": 6,
+            "code": "robot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.040, dy=+0.015, dz=+0.210, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(3)\nrobot.goto(p0, dz=+0.180, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.040, dy=+0.015, dz=+0.210, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(3)\nrobot.goto(p0, dz=+0.180, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 32,
+          "task_id": "COLD-RETRIEVE-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 360,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 10,
+            "code": "p0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.016, dy=-0.191, dz=+0.218, pitch=70, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.042, dy=-0.038, dz=+0.220, pitch=68, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.049, dy=+0.050, dz=+0.223, pitch=68, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.049, dy=+0.050, dz=+0.128, pitch=68, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.049, dy=+0.050, dz=+0.044, pitch=68, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.049, dy=+0.050, pitch=68, yaw=1, roll=-150)\nrobot.wait(350)\nrobot.wait(350)\nrobot.wait(350)\nrobot.wait(292)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.016, dy=-0.191, dz=+0.218, pitch=70, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.042, dy=-0.038, dz=+0.220, pitch=68, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.049, dy=+0.050, dz=+0.223, pitch=68, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.049, dy=+0.050, dz=+0.128, pitch=68, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.049, dy=+0.050, dz=+0.044, pitch=68, yaw=1, roll=-150)\nrobot.goto(p0, dx=-0.049, dy=+0.050, pitch=68, yaw=1, roll=-150)\nrobot.wait(350)\nrobot.wait(350)\nrobot.wait(350)\nrobot.wait(292)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 136,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 5,
+            "comment_lines": 0,
+            "api_calls": 5,
+            "motion_calls": 4,
+            "code": "robot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.016, dy=+0.151, dz=+0.010, pitch=89, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.wait(1)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.016, dy=+0.151, dz=+0.010, pitch=89, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.wait(1)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 48,
+          "task_id": "L-CARBONATE-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 120,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              5
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 4,
+            "comment_lines": 0,
+            "api_calls": 4,
+            "motion_calls": 3,
+            "code": "p0 = live.unproject(397, 358, snap=False, som_id=5)\nrobot.goto(p0, dx=-0.121, dy=+0.007, dz=-0.063, pitch=80, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(250)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(397, 358, snap=False, som_id=5)\nrobot.goto(p0, dx=-0.121, dy=+0.007, dz=-0.063, pitch=80, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(250)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 142,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              5
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "p0 = live.unproject(397, 358, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=-0.040, dy=+0.010, dz=+0.129, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(24)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(397, 358, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=-0.040, dy=+0.010, dz=+0.129, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(24)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 64,
+          "task_id": "R-ELECTRORECOVERY-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 265,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              0
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 9,
+            "comment_lines": 0,
+            "api_calls": 9,
+            "motion_calls": 8,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(178, 697, snap=False, som_id=0)\nrobot.goto(p0, dx=-0.023, dy=+0.211, dz=+0.262, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.018, dy=+0.130, dz=+0.237, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.010, dy=+0.050, dz=+0.209, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.wait(30)\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=-90, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(178, 697, snap=False, som_id=0)\nrobot.goto(p0, dx=-0.023, dy=+0.211, dz=+0.262, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.018, dy=+0.130, dz=+0.237, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.010, dy=+0.050, dz=+0.209, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.wait(30)\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=-90, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 125,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              0
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 5,
+            "comment_lines": 0,
+            "api_calls": 5,
+            "motion_calls": 4,
+            "code": "p0 = live.unproject(178, 697, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, dx=-0.038, dy=+0.010, dz=+0.180, pitch=89, yaw=-100, roll=0)\nrobot.gripper('close')\nrobot.wait(20)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(178, 697, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, dx=-0.038, dy=+0.010, dz=+0.180, pitch=89, yaw=-100, roll=0)\nrobot.gripper('close')\nrobot.wait(20)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        }
+      ],
+      "temp02_2048_8paired": [
+        {
+          "idx": 4,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 452,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 10,
+            "code": "p0 = live.unproject(374, 704, snap=False, som_id=2)\nrobot.goto(p0, dx=-0.348, dy=-0.112, dz=+0.101, pitch=89, yaw=157, roll=0)\nrobot.goto(p0, dx=-0.388, dy=-0.065, dz=+0.203, pitch=89, yaw=141, roll=0)\nrobot.goto(p0, dx=-0.375, dy=-0.018, dz=+0.340, pitch=90, yaw=126, roll=0)\nrobot.goto(p0, dx=-0.300, dy=+0.043, dz=+0.317, pitch=90, yaw=126, roll=0)\nrobot.goto(p0, dx=-0.182, dy=+0.082, dz=+0.285, pitch=89, yaw=126, roll=0)\nrobot.goto(p0, dx=-0.068, dy=+0.092, dz=+0.241, pitch=89, yaw=126, roll=0)\nrobot.goto(p0, dx=+0.033, dy=+0.082, dz=+0.183, pitch=89, yaw=126, roll=0)\nrobot.goto(p0, dx=+0.033, dy=+0.077, dz=+0.067, pitch=89, yaw=126, roll=0)\nrobot.goto(p0, pitch=90, yaw=126, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(374, 704, snap=False, som_id=2)\nrobot.goto(p0, dx=-0.348, dy=-0.112, dz=+0.101, pitch=89, yaw=157, roll=0)\nrobot.goto(p0, dx=-0.388, dy=-0.065, dz=+0.203, pitch=89, yaw=141, roll=0)\nrobot.goto(p0, dx=-0.375, dy=-0.018, dz=+0.340, pitch=90, yaw=126, roll=0)\nrobot.goto(p0, dx=-0.300, dy=+0.043, dz=+0.317, pitch=90, yaw=126, roll=0)\nrobot.goto(p0, dx=-0.182, dy=+0.082, dz=+0.285, pitch=89, yaw=126, roll=0)\nrobot.goto(p0, dx=-0.068, dy=+0.092, dz=+0.241, pitch=89, yaw=126, roll=0)\nrobot.goto(p0, dx=+0.033, dy=+0.082, dz=+0.183, pitch=89, yaw=126, roll=0)\nrobot.goto(p0, dx=+0.033, dy=+0.077, dz=+0.067, pitch=89, yaw=126, roll=0)\nrobot.goto(p0, pitch=90, yaw=126, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 202,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 8,
+            "comment_lines": 0,
+            "api_calls": 8,
+            "motion_calls": 7,
+            "code": "p0 = live.unproject(374, 704, dd=0.014, snap=True, som_id=2)\nrobot.goto(p0, dx=-0.040, dy=+0.015, dz=+0.245, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(1)\nrobot.goto(p0, dz=+0.310, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.010, dy=+0.010, dz=+0.310, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.wait(1)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(374, 704, dd=0.014, snap=True, som_id=2)\nrobot.goto(p0, dx=-0.040, dy=+0.015, dz=+0.245, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(1)\nrobot.goto(p0, dz=+0.310, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.010, dy=+0.010, dz=+0.310, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.wait(1)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 6,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 607,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              9
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 17,
+            "comment_lines": 0,
+            "api_calls": 17,
+            "motion_calls": 16,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(731, 583, dd=0.014, snap=True, som_id=9)\nrobot.goto(p0, dx=+0.308, dy=-0.411, dz=+0.130, pitch=90, yaw=133, roll=0)\nrobot.goto(p0, dx=+0.210, dy=-0.262, dz=+0.122, pitch=86, yaw=-106, roll=0)\nrobot.goto(p0, dx=+0.100, dy=-0.107, dz=+0.091, pitch=84, yaw=-94, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.045, dy=-0.010, dz=+0.205, pitch=75, yaw=162, roll=-90)\nrobot.goto(p0, dz=+0.255, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dx=+0.124, dy=+0.091, dz=+0.255, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dx=+0.249, dy=+0.052, dz=+0.255, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dx=+0.249, dy=+0.052, dz=+0.035, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dx=+0.124, dy=+0.091, dz=+0.035, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dz=+0.255, pitch=1, yaw=90, roll=-180)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.025, dy=-0.230, dz=+0.322, pitch=2, yaw=89, roll=-179)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(731, 583, dd=0.014, snap=True, som_id=9)\nrobot.goto(p0, dx=+0.308, dy=-0.411, dz=+0.130, pitch=90, yaw=133, roll=0)\nrobot.goto(p0, dx=+0.210, dy=-0.262, dz=+0.122, pitch=86, yaw=-106, roll=0)\nrobot.goto(p0, dx=+0.100, dy=-0.107, dz=+0.091, pitch=84, yaw=-94, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.045, dy=-0.010, dz=+0.205, pitch=75, yaw=162, roll=-90)\nrobot.goto(p0, dz=+0.255, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dx=+0.124, dy=+0.091, dz=+0.255, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dx=+0.249, dy=+0.052, dz=+0.255, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dx=+0.249, dy=+0.052, dz=+0.035, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dx=+0.124, dy=+0.091, dz=+0.035, pitch=1, yaw=90, roll=-180)\nrobot.goto(p0, dz=+0.255, pitch=1, yaw=90, roll=-180)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.025, dy=-0.230, dz=+0.322, pitch=2, yaw=89, roll=-179)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 234,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              5
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 7,
+            "comment_lines": 0,
+            "api_calls": 7,
+            "motion_calls": 6,
+            "code": "p0 = live.unproject(402, 663, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=-0.040, dy=+0.012, dz=+0.180, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.250, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.180, dy=+0.010, dz=+0.250, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.180, dy=+0.010, dz=+0.080, pitch=89, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(402, 663, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=-0.040, dy=+0.012, dz=+0.180, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.250, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.180, dy=+0.010, dz=+0.250, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.180, dy=+0.010, dz=+0.080, pitch=89, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 10,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 330,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 10,
+            "comment_lines": 0,
+            "api_calls": 10,
+            "motion_calls": 9,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(491, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.010, dy=+0.188, dz=+0.287, pitch=68, yaw=123, roll=-11)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.411, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=+0.298, dy=+0.095, dz=+0.492, pitch=69, yaw=139, roll=-6)\nrobot.goto(p0, dx=+0.469, dy=+0.010, dz=+0.420, pitch=54, yaw=164, roll=-24)\nrobot.goto(p0, dx=+0.469, dy=+0.010, dz=+0.095, pitch=54, yaw=164, roll=-24)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(491, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.010, dy=+0.188, dz=+0.287, pitch=68, yaw=123, roll=-11)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.411, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=+0.298, dy=+0.095, dz=+0.492, pitch=69, yaw=139, roll=-6)\nrobot.goto(p0, dx=+0.469, dy=+0.010, dz=+0.420, pitch=54, yaw=164, roll=-24)\nrobot.goto(p0, dx=+0.469, dy=+0.010, dz=+0.095, pitch=54, yaw=164, roll=-24)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 132,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "p0 = live.unproject(491, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.011, dy=-0.003, dz=+0.178, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(145)\nrobot.gripper('open')\nrobot.wait(145)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(491, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.011, dy=-0.003, dz=+0.178, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(145)\nrobot.gripper('open')\nrobot.wait(145)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 12,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 451,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2,
+              5
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 15,
+            "comment_lines": 0,
+            "api_calls": 15,
+            "motion_calls": 13,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=+0.323, dy=+0.119, dz=+0.129, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.323, dy=-0.016, dz=+0.122, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.026, dy=-0.016, dz=+0.098, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.217, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.288, dy=+0.011, dz=+0.227, pitch=87, yaw=0, roll=0)\np1 = live.unproject(389, 660, snap=False, som_id=2)\nrobot.goto(p1, dy=-0.019, dz=+0.244, pitch=88, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.232, pitch=90, yaw=0, roll=0)\nrobot.goto(p1, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.175, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=+0.323, dy=+0.119, dz=+0.129, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.323, dy=-0.016, dz=+0.122, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.026, dy=-0.016, dz=+0.098, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.217, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.288, dy=+0.011, dz=+0.227, pitch=87, yaw=0, roll=0)\np1 = live.unproject(389, 660, snap=False, som_id=2)\nrobot.goto(p1, dy=-0.019, dz=+0.244, pitch=88, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.232, pitch=90, yaw=0, roll=0)\nrobot.goto(p1, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.175, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 131,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "p0 = live.unproject(502, 766, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.040, dy=-0.015, dz=+0.169, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(150)\nrobot.gripper('open')\nrobot.wait(150)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(502, 766, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.040, dy=-0.015, dz=+0.169, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(150)\nrobot.gripper('open')\nrobot.wait(150)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 15,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 228,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              6
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 8,
+            "comment_lines": 0,
+            "api_calls": 8,
+            "motion_calls": 7,
+            "code": "p0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=-0.030, dy=-0.035, dz=+0.255, pitch=72, yaw=108, roll=-111)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=129, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dz=+0.240, pitch=90, yaw=129, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=-0.030, dy=-0.035, dz=+0.255, pitch=72, yaw=108, roll=-111)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=129, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dz=+0.240, pitch=90, yaw=129, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 236,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              7
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 7,
+            "comment_lines": 0,
+            "api_calls": 7,
+            "motion_calls": 6,
+            "code": "p0 = live.unproject(554, 761, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=-0.040, dy=+0.010, dz=+0.210, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.280, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.120, dy=+0.120, dz=+0.280, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=+0.120, dy=+0.120, dz=+0.095, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(554, 761, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=-0.040, dy=+0.010, dz=+0.210, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.280, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.120, dy=+0.120, dz=+0.280, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=+0.120, dy=+0.120, dz=+0.095, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 1,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 188,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              1
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(356, 840, snap=False, som_id=1)\nrobot.goto(p0, dx=-0.284, dy=+0.016, dz=+0.139, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.033, dy=-0.016, dz=+0.132, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.039, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(356, 840, snap=False, som_id=1)\nrobot.goto(p0, dx=-0.284, dy=+0.016, dz=+0.139, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.033, dy=-0.016, dz=+0.132, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.039, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 309,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              1,
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 9,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(356, 840, dd=0.014, snap=True, som_id=1)\nrobot.goto(p0, dx=-0.040, dy=+0.011, dz=+0.239, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.012, dy=-0.006, dz=+0.177, pitch=90, yaw=0, roll=0)\np1 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p1, dx=+0.007, dy=+0.008, dz=+0.127, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.135, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(356, 840, dd=0.014, snap=True, som_id=1)\nrobot.goto(p0, dx=-0.040, dy=+0.011, dz=+0.239, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.012, dy=-0.006, dz=+0.177, pitch=90, yaw=0, roll=0)\np1 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p1, dx=+0.007, dy=+0.008, dz=+0.127, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.135, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 16,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 419,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 12,
+            "comment_lines": 0,
+            "api_calls": 12,
+            "motion_calls": 11,
+            "code": "p0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.023, dy=-0.041, dz=+0.233, pitch=60, yaw=77, roll=-103)\nrobot.goto(p0, dz=+0.180, pitch=90, yaw=89, roll=0)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.177, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.086, dy=-0.078, dz=+0.206, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.114, dz=+0.207, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.114, dz=+0.070, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.130, dy=-0.115, dz=-0.012, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.130, dy=-0.115, dz=-0.020, pitch=89, yaw=90, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.023, dy=-0.041, dz=+0.233, pitch=60, yaw=77, roll=-103)\nrobot.goto(p0, dz=+0.180, pitch=90, yaw=89, roll=0)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.177, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.086, dy=-0.078, dz=+0.206, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.114, dz=+0.207, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.114, dz=+0.070, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.130, dy=-0.115, dz=-0.012, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.130, dy=-0.115, dz=-0.020, pitch=89, yaw=90, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 333,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 10,
+            "code": "robot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.036, dy=-0.028, dz=+0.238, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.012, dy=+0.012, dz=+0.110, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(35)\nrobot.goto(p0, dx=+0.012, dy=+0.012, dz=+0.235, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.180, dy=+0.020, dz=+0.235, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.180, dy=+0.020, dz=+0.055, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.wait(20)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.036, dy=-0.028, dz=+0.238, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.012, dy=+0.012, dz=+0.110, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(35)\nrobot.goto(p0, dx=+0.012, dy=+0.012, dz=+0.235, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.180, dy=+0.020, dz=+0.235, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.180, dy=+0.020, dz=+0.055, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.wait(20)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 32,
+          "task_id": "COLD-RETRIEVE-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 792,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 21,
+            "comment_lines": 0,
+            "api_calls": 21,
+            "motion_calls": 20,
+            "code": "p0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.029, dy=-0.109, dz=+0.243, pitch=69, yaw=10, roll=-168)\nrobot.goto(p0, dx=-0.018, dy=-0.012, dz=+0.200, pitch=65, yaw=11, roll=-167)\nrobot.goto(p0, dz=+0.104, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=-0.026, dy=+0.060, dz=+0.106, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.070, dy=+0.141, dz=+0.106, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.087, dy=+0.235, dz=+0.110, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.087, dy=+0.235, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.026, dy=+0.235, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.011, dy=+0.111, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.011, dy=+0.111, dz=+0.051, pitch=90, yaw=-90, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.011, dy=+0.111, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.020, dy=-0.013, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.020, dy=-0.013, dz=+0.119, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.012, dy=-0.013, dz=+0.119, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=65, yaw=11, roll=-167)\nrobot.goto(p0, pitch=65, yaw=11, roll=-167)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.029, dy=-0.109, dz=+0.243, pitch=69, yaw=10, roll=-168)\nrobot.goto(p0, dx=-0.018, dy=-0.012, dz=+0.200, pitch=65, yaw=11, roll=-167)\nrobot.goto(p0, dz=+0.104, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=-0.026, dy=+0.060, dz=+0.106, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.070, dy=+0.141, dz=+0.106, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.087, dy=+0.235, dz=+0.110, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.087, dy=+0.235, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.026, dy=+0.235, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.011, dy=+0.111, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.011, dy=+0.111, dz=+0.051, pitch=90, yaw=-90, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.011, dy=+0.111, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.020, dy=-0.013, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.020, dy=-0.013, dz=+0.119, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.012, dy=-0.013, dz=+0.119, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dz=+0.336, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=65, yaw=11, roll=-167)\nrobot.goto(p0, pitch=65, yaw=11, roll=-167)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 158,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 8,
+            "comment_lines": 0,
+            "api_calls": 8,
+            "motion_calls": 7,
+            "code": "robot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.016, dy=+0.163, dz=+0.239, pitch=89, yaw=90, roll=0)\nrobot.wait(24)\nrobot.gripper('close')\nrobot.wait(12)\nrobot.gripper('open')\nrobot.wait(18)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.016, dy=+0.163, dz=+0.239, pitch=89, yaw=90, roll=0)\nrobot.wait(24)\nrobot.gripper('close')\nrobot.wait(12)\nrobot.gripper('open')\nrobot.wait(18)\n</parameter>\n</function>\n</tool_call>"
+          }
+        }
+      ],
+      "temp06_2048_8paired": [
+        {
+          "idx": 4,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 331,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 8,
+            "comment_lines": 0,
+            "api_calls": 8,
+            "motion_calls": 7,
+            "code": "p0 = live.unproject(374, 704, snap=False, som_id=2)\nrobot.goto(p0, dx=-0.364, dy=-0.102, dz=+0.128, pitch=89, yaw=157, roll=0)\nrobot.goto(p0, dx=-0.364, dy=-0.055, dz=+0.278, pitch=89, yaw=157, roll=0)\nrobot.goto(p0, dx=-0.275, dy=+0.109, dz=+0.295, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.119, dy=+0.184, dz=+0.241, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.049, dy=+0.201, dz=+0.135, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.049, dy=+0.201, dz=+0.046, pitch=89, yaw=0, roll=0)\nrobot.wait(350)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(374, 704, snap=False, som_id=2)\nrobot.goto(p0, dx=-0.364, dy=-0.102, dz=+0.128, pitch=89, yaw=157, roll=0)\nrobot.goto(p0, dx=-0.364, dy=-0.055, dz=+0.278, pitch=89, yaw=157, roll=0)\nrobot.goto(p0, dx=-0.275, dy=+0.109, dz=+0.295, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.119, dy=+0.184, dz=+0.241, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.049, dy=+0.201, dz=+0.135, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.049, dy=+0.201, dz=+0.046, pitch=89, yaw=0, roll=0)\nrobot.wait(350)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 117,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 4,
+            "comment_lines": 0,
+            "api_calls": 4,
+            "motion_calls": 3,
+            "code": "p0 = live.unproject(703, 790, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.107, dy=-0.012, dz=+0.339, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\nrobot.wait(100)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(703, 790, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.107, dy=-0.012, dz=+0.339, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\nrobot.wait(100)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 6,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 332,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              9
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 9,
+            "comment_lines": 0,
+            "api_calls": 9,
+            "motion_calls": 8,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(731, 583, dd=0.014, snap=True, som_id=9)\nrobot.goto(p0, dx=+0.308, dy=-0.240, dz=+0.117, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.239, dy=-0.256, dz=+0.128, pitch=86, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.159, dy=-0.261, dz=+0.113, pitch=85, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.082, dy=-0.263, dz=+0.084, pitch=84, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.014, dy=-0.256, dz=+0.051, pitch=84, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.012, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(731, 583, dd=0.014, snap=True, som_id=9)\nrobot.goto(p0, dx=+0.308, dy=-0.240, dz=+0.117, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.239, dy=-0.256, dz=+0.128, pitch=86, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.159, dy=-0.261, dz=+0.113, pitch=85, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.082, dy=-0.263, dz=+0.084, pitch=84, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.014, dy=-0.256, dz=+0.051, pitch=84, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.012, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 242,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 9,
+            "comment_lines": 0,
+            "api_calls": 9,
+            "motion_calls": 8,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(230, 591, snap=False, som_id=2)\nrobot.goto(p0, dx=+0.09, dy=+0.05, dz=+0.24, pitch=75, yaw=174, roll=0)\nrobot.goto(p0, pitch=90, yaw=174, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.02, dy=+0.00, dz=+0.22, pitch=90, yaw=174, roll=0)\nrobot.goto(p0, dx=+0.13, dy=+0.06, dz=+0.26, pitch=90, yaw=174, roll=0)\nrobot.gripper('open')\nrobot.wait(120)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(230, 591, snap=False, som_id=2)\nrobot.goto(p0, dx=+0.09, dy=+0.05, dz=+0.24, pitch=75, yaw=174, roll=0)\nrobot.goto(p0, pitch=90, yaw=174, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.02, dy=+0.00, dz=+0.22, pitch=90, yaw=174, roll=0)\nrobot.goto(p0, dx=+0.13, dy=+0.06, dz=+0.26, pitch=90, yaw=174, roll=0)\nrobot.gripper('open')\nrobot.wait(120)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 10,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 407,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              3,
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 14,
+            "comment_lines": 0,
+            "api_calls": 14,
+            "motion_calls": 12,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(491, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.018, dy=+0.170, dz=+0.389, pitch=68, yaw=123, roll=-10)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.274, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dz=+0.425, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.165, dy=+0.030, dz=+0.426, pitch=90, yaw=113, roll=0)\np1 = live.unproject(353, 838, snap=False, som_id=3)\nrobot.goto(p1, dx=-0.029, dy=+0.066, dz=+0.404, pitch=90, yaw=113, roll=0)\nrobot.goto(p1, dz=+0.075, pitch=90, yaw=113, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.279, pitch=90, yaw=113, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(491, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.018, dy=+0.170, dz=+0.389, pitch=68, yaw=123, roll=-10)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.274, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dz=+0.425, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.165, dy=+0.030, dz=+0.426, pitch=90, yaw=113, roll=0)\np1 = live.unproject(353, 838, snap=False, som_id=3)\nrobot.goto(p1, dx=-0.029, dy=+0.066, dz=+0.404, pitch=90, yaw=113, roll=0)\nrobot.goto(p1, dz=+0.075, pitch=90, yaw=113, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.279, pitch=90, yaw=113, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 146,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              6
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 7,
+            "comment_lines": 0,
+            "api_calls": 7,
+            "motion_calls": 6,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(582, 755, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=-0.041, dy=-0.051, dz=+0.144, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(137)\nrobot.gripper('open')\nrobot.wait(121)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(582, 755, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=-0.041, dy=-0.051, dz=+0.144, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(137)\nrobot.gripper('open')\nrobot.wait(121)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 12,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 738,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2,
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 21,
+            "comment_lines": 0,
+            "api_calls": 21,
+            "motion_calls": 19,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(389, 660, dd=0.014, snap=True, som_id=2)\nrobot.goto(p0, dx=-0.337, dy=-0.125, dz=+0.288, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.277, dy=-0.052, dz=+0.430, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.192, dy=-0.017, dz=+0.569, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.101, dy=+0.012, dz=+0.651, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.032, dy=+0.040, dz=+0.664, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.023, dy=+0.063, dz=+0.634, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.084, dy=+0.079, dz=+0.563, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.112, dy=+0.071, dz=+0.461, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.103, dy=+0.035, dz=+0.339, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.042, dy=-0.015, dz=+0.207, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.175, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, pitch=88, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.208, pitch=88, yaw=0, roll=0)\np1 = live.unproject(502, 766, snap=False, som_id=4)\nrobot.goto(p1, dx=+0.065, dy=-0.055, dz=+0.326, pitch=88, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.396, pitch=88, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.172, pitch=88, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(389, 660, dd=0.014, snap=True, som_id=2)\nrobot.goto(p0, dx=-0.337, dy=-0.125, dz=+0.288, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.277, dy=-0.052, dz=+0.430, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.192, dy=-0.017, dz=+0.569, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.101, dy=+0.012, dz=+0.651, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.032, dy=+0.040, dz=+0.664, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.023, dy=+0.063, dz=+0.634, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.084, dy=+0.079, dz=+0.563, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.112, dy=+0.071, dz=+0.461, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.103, dy=+0.035, dz=+0.339, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.042, dy=-0.015, dz=+0.207, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.175, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, pitch=88, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.208, pitch=88, yaw=0, roll=0)\np1 = live.unproject(502, 766, snap=False, som_id=4)\nrobot.goto(p1, dx=+0.065, dy=-0.055, dz=+0.326, pitch=88, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.396, pitch=88, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.172, pitch=88, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 313,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2,
+              5
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 10,
+            "comment_lines": 0,
+            "api_calls": 10,
+            "motion_calls": 8,
+            "code": "p0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=-0.048, dy=-0.175, dz=+0.239, pitch=84, yaw=-12, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.012, dy=+0.001, dz=+0.218, pitch=89, yaw=0, roll=0)\np1 = live.unproject(389, 660, snap=False, som_id=2)\nrobot.goto(p1, dx=+0.070, dy=+0.111, dz=+0.244, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dx=+0.014, dy=+0.001, dz=+0.195, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=5)\nrobot.goto(p0, dx=-0.048, dy=-0.175, dz=+0.239, pitch=84, yaw=-12, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.012, dy=+0.001, dz=+0.218, pitch=89, yaw=0, roll=0)\np1 = live.unproject(389, 660, snap=False, som_id=2)\nrobot.goto(p1, dx=+0.070, dy=+0.111, dz=+0.244, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dx=+0.014, dy=+0.001, dz=+0.195, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 15,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 2048,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": false,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(548, 535, snap=False, som_id=6)\nrobot.goto(p0, dx=-0.059, dy=-0.144, dz=+0.394, pitch=34, yaw=71, roll=-113)\nrobot.goto(p0, dx=-0.020, dy=-0.138, dz=+0.329, pitch=42, yaw=68, roll=-127)\nrobot.goto(p0, dx=-0.138, dy=-0.064, dz=+0.180, pitch=61, yaw=121, roll=152)\nrobot.goto(p0, dx=-0.083, dy=-0.026, dz=+0.160, pitch=65, yaw=131, roll=145)\nrobot.goto(p0, dz=+0.098, pitch=90, yaw=155, roll=0)\nrobot.goto(p0, dz=+0.079, pitch=90, yaw=155, roll=0)\nrobot.goto(p0, pitch=90, yaw=155, roll=0)\nrobot.gripper('close')\nrobot.wait(27)\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.300, pitch=90, yaw=155, roll=0)\nrobot.wait(22)\nrobot.goto(p0, dx=-0.020, dy=-0.147, dz=+0.305, pitch=84, yaw=146, roll=0)\nrobot.goto(p0, dx=-0.039, dy=-0.158, dz=+0.302, pitch=80, yaw=139, roll=0)\nrobot.goto(p0, dx=-0.070, dy=-0.153, dz=+0.302, pitch=76, yaw=131, roll=0)\nrobot.goto(p0, dx=-0.107, dy=-0.132, dz=+0.303, pitch=70, yaw=121, roll=0)\nrobot.goto(p0, dx=-0.124, dy=-0.112, dz=+0.304, pitch=64, yaw=110, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.103, dz=+0.304, pitch=58, yaw=97, roll=0)\nrobot.goto(p0, dx=-0.130, dy=-0.093, dz=+0.304, pitch=53, yaw=83, roll=0)\nrobot.goto(p0, dx=-0.127, dy=-0.086, dz=+0.305, pitch=48, yaw=69, roll=0)\nrobot.goto(p0, dx=-0.127, dy=-0.079, dz=+0.305, pitch=44, yaw=55, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.071, dz=+0.306, pitch=41, yaw=41, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.065, dz=+0.306, pitch=38, yaw=27, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.059, dz=+0.306, pitch=36, yaw=13, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.053, dz=+0.306, pitch=35, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.046, dz=+0.306, pitch=35, yaw=-14, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.039, dz=+0.306, pitch=36, yaw=-28, roll=0)\nrobot.goto(p0, dx=-0.129, dy=-0.032, dz=+0.306, pitch=38, yaw=-42, roll=0)\nrobot.goto(p0, dx=-0.128, dy=-0.023, dz=+0.306, pitch=41, yaw=-56, roll=0)\nrobot.goto(p0, dx=-0.125, dy=-0.014, dz=+0.306, pitch=45, yaw=-70, roll=0)\nrobot.goto(p0, dx=-0.119, dy=-0.003, dz=+0.306, pitch=49, yaw=-84, roll=0)\nrobot.goto(p0, dx=-0.109, dy=+0.007, dz=+0.306, pitch=53, yaw=-98, roll=0)\nrobot.goto(p0, dx=-0.096, dy=+0.018, dz=+0.306, pitch=57, yaw=-112, roll=0)\nrobot.goto(p0, dx=-0.079, dy=+0.029, dz=+0.306, pitch=60, yaw=-126, roll=0)\nrobot.goto(p0, dx=-0.058, dy=+0.040, dz=+0.306, pitch=63, yaw=-140, roll=0)\nrobot.goto(p0, dx=-0.033, dy=+0.051, dz=+0.306, pitch=65, yaw=-154, roll=0)\nrobot.goto(p0, dx=+0.012, dy=+0.070, dz=+0.306, pitch=65, yaw=-170, roll=0)\nrobot.goto(p0, dx=+0.033, dy=+0.046, dz=+0.306, pitch=65, yaw=-154, roll=0)\nrobot.goto(p0, dx=+0.057, dy=+0.019, dz=+0.306, pitch=63, yaw=-140, roll=0)\nrobot.goto(p0, dx=+0.077, dy=-0.007, dz=+0.306, pitch=60, yaw=-126, roll=0)\nrobot.goto(p0, dx=+0.092, dy=-0.035, dz=+0.306, pitch=57, yaw=-112, roll=0)\nrobot.goto(p0, dx=+0.104, dy=-0.063, dz=+0.306, pitch=53, yaw=-98, roll=0)\nrobot.goto(p0, dx=+0.114, dy=-0.090, dz=+0.306, pitch=49, yaw=-84, roll=0)\nrobot.goto(p0, dx=+0.119, dy=-0.115, dz=+0.306, pitch=45, yaw=-70, roll=0)\nrobot.goto(p0, dx=+0.121, dy=-0.139, dz=+0.306, pitch=41, yaw=-56, roll=0)\nrobot.goto(p0, dx=+0.118, dy=-0.162, dz=+0.306, pitch=38, yaw=-42, roll=0)\nrobot.goto(p0, dx=+0.111, dy=-0.184, dz=+0.306, pitch=36, yaw=-28, roll=0)\nrobot.goto(p0, dx=+0.101, dy=-0.204, dz=+0.306, pitch=35, yaw=-14, roll=0)\nrobot.goto(p0, dx=+0.088, dy=-0.2"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 199,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              7
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 7,
+            "comment_lines": 0,
+            "api_calls": 7,
+            "motion_calls": 6,
+            "code": "p0 = live.unproject(554, 761, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=-0.040, dy=+0.020, dz=+0.217, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.249, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.213, dy=-0.267, dz=+0.250, pitch=90, yaw=-90, roll=0)\nrobot.gripper('open')\nrobot.wait(12)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(554, 761, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=-0.040, dy=+0.020, dz=+0.217, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.249, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.213, dy=-0.267, dz=+0.250, pitch=90, yaw=-90, roll=0)\nrobot.gripper('open')\nrobot.wait(12)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 1,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 2048,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": true,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(356, 840, snap=False, som_id=1)\nrobot.goto(p0, dx=-0.090, dy=+0.301, dz=+0.314, pitch=48, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.067, dy=+0.256, dz=+0.467, pitch=69, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.153, dz=+0.430, pitch=86, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.070, dz=+0.269, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, pitch=90, yaw=-8, roll=169)\nrobot.gripper('close')\nrobot.goto(p0, dy=+0.132, dz=+0.204, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.019, dy=+0.205, dz=+0.264, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.019, dy=+0.205, dz=+0.428, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.289, dz=+0.463, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.034, dy=+0.316, dz=+0.467, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.315, dz=+0.474, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.014, dy=+0.294, dz=+0.474, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.316, dz=+0.476, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=+0.476, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=+0.310, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.298, dz=+0.272, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.034, dy=+0.316, dz=+0.272, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.315, dz=+0.272, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.014, dy=+0.294, dz=+0.272, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.316, dz=+0.272, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=+0.272, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=+0.106, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.298, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.034, dy=+0.316, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.315, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.014, dy=+0.294, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.316, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=-0.098, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.298, dz=-0.136, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.034, dy=+0.316, dz=-0.136, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.315, dz=-0.136, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.014, dy=+0.294, dz=-0.136, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.316, dz=-0.136, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=-0.136, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=+0.030, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.298, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.034, dy=+0.316, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.012, dy=+0.315, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=+0.014, dy=+0.294, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.316, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=+0.068, pitch=89, yaw=-8, roll=169)\nrobot.goto(p0, dx=-0.027, dy=+0.178, dz=+0.234, pitch=89, yaw=-8, roll="
+          },
+          "W4_NF4_g64": {
+            "n_gen": 260,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              0
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 9,
+            "comment_lines": 0,
+            "api_calls": 9,
+            "motion_calls": 8,
+            "code": "robot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(324, 421, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, dx=-0.016, dy=+0.008, dz=+0.249, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.006, dy=-0.010, dz=+0.167, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=+0.064, dy=-0.020, dz=+0.247, pitch=88, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(324, 421, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, dx=-0.016, dy=+0.008, dz=+0.249, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.006, dy=-0.010, dz=+0.167, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=+0.064, dy=-0.020, dz=+0.247, pitch=88, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 16,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 394,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 10,
+            "code": "p0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.025, dy=-0.041, dz=+0.233, pitch=50, yaw=9, roll=157)\nrobot.goto(p0, dz=+0.180, pitch=62, yaw=-101, roll=30)\nrobot.goto(p0, pitch=62, yaw=-100, roll=30)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.008, dz=+0.220, pitch=62, yaw=-100, roll=30)\nrobot.goto(p0, dx=-0.038, dy=-0.139, dz=+0.259, pitch=62, yaw=-98, roll=30)\nrobot.goto(p0, dx=-0.110, dy=-0.273, dz=+0.299, pitch=62, yaw=-98, roll=31)\nrobot.goto(p0, dx=-0.127, dy=-0.328, dz=+0.310, pitch=90, yaw=-99, roll=31)\nrobot.goto(p0, dx=-0.127, dy=-0.328, dz=+0.036, pitch=90, yaw=-99, roll=31)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.025, dy=-0.041, dz=+0.233, pitch=50, yaw=9, roll=157)\nrobot.goto(p0, dz=+0.180, pitch=62, yaw=-101, roll=30)\nrobot.goto(p0, pitch=62, yaw=-100, roll=30)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.008, dz=+0.220, pitch=62, yaw=-100, roll=30)\nrobot.goto(p0, dx=-0.038, dy=-0.139, dz=+0.259, pitch=62, yaw=-98, roll=30)\nrobot.goto(p0, dx=-0.110, dy=-0.273, dz=+0.299, pitch=62, yaw=-98, roll=31)\nrobot.goto(p0, dx=-0.127, dy=-0.328, dz=+0.310, pitch=90, yaw=-99, roll=31)\nrobot.goto(p0, dx=-0.127, dy=-0.328, dz=+0.036, pitch=90, yaw=-99, roll=31)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 225,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 7,
+            "comment_lines": 0,
+            "api_calls": 7,
+            "motion_calls": 6,
+            "code": "robot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.036, dy=-0.029, dz=+0.239, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.004, dy=+0.017, dz=+0.154, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(10)\nrobot.goto(p0, dx=+0.043, dy=-0.005, dz=+0.290, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.036, dy=-0.029, dz=+0.239, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.004, dy=+0.017, dz=+0.154, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(10)\nrobot.goto(p0, dx=+0.043, dy=-0.005, dz=+0.290, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 32,
+          "task_id": "COLD-RETRIEVE-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 567,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 17,
+            "comment_lines": 0,
+            "api_calls": 17,
+            "motion_calls": 16,
+            "code": "p0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.029, dy=-0.109, dz=+0.269, pitch=71, yaw=10, roll=-170)\nrobot.goto(p0, dx=-0.027, dy=-0.007, dz=+0.222, pitch=72, yaw=10, roll=-169)\nrobot.goto(p0, dz=+0.143, pitch=89, yaw=-101, roll=0)\nrobot.goto(p0, pitch=90, yaw=-100, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=-0.080, dy=-0.199, dz=+0.166, pitch=88, yaw=-99, roll=0)\nrobot.goto(p0, dx=-0.238, dy=-0.441, dz=+0.205, pitch=88, yaw=-98, roll=0)\nrobot.goto(p0, dx=-0.238, dy=-0.452, dz=+0.050, pitch=89, yaw=-98, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.236, dy=-0.446, dz=+0.222, pitch=88, yaw=-98, roll=0)\nrobot.goto(p0, dx=-0.028, dy=-0.072, dz=+0.224, pitch=87, yaw=-99, roll=0)\nrobot.goto(p0, dx=-0.029, dy=-0.017, pitch=90, yaw=-100, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=-0.028, dy=+0.059, pitch=89, yaw=-100, roll=0)\nrobot.goto(p0, dx=-0.029, dy=-0.017, pitch=90, yaw=-100, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.029, dy=-0.109, dz=+0.269, pitch=71, yaw=10, roll=-170)\nrobot.goto(p0, dx=-0.027, dy=-0.007, dz=+0.222, pitch=72, yaw=10, roll=-169)\nrobot.goto(p0, dz=+0.143, pitch=89, yaw=-101, roll=0)\nrobot.goto(p0, pitch=90, yaw=-100, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=-0.080, dy=-0.199, dz=+0.166, pitch=88, yaw=-99, roll=0)\nrobot.goto(p0, dx=-0.238, dy=-0.441, dz=+0.205, pitch=88, yaw=-98, roll=0)\nrobot.goto(p0, dx=-0.238, dy=-0.452, dz=+0.050, pitch=89, yaw=-98, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.236, dy=-0.446, dz=+0.222, pitch=88, yaw=-98, roll=0)\nrobot.goto(p0, dx=-0.028, dy=-0.072, dz=+0.224, pitch=87, yaw=-99, roll=0)\nrobot.goto(p0, dx=-0.029, dy=-0.017, pitch=90, yaw=-100, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=-0.028, dy=+0.059, pitch=89, yaw=-100, roll=0)\nrobot.goto(p0, dx=-0.029, dy=-0.017, pitch=90, yaw=-100, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 123,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 4,
+            "comment_lines": 0,
+            "api_calls": 4,
+            "motion_calls": 3,
+            "code": "robot.patch_impedance(vel_scale=1.0)\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.240, dy=-0.015, dz=+0.245, pitch=88, yaw=0, roll=0)\nrobot.wait(35)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.0)\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.240, dy=-0.015, dz=+0.245, pitch=88, yaw=0, roll=0)\nrobot.wait(35)\n</parameter>\n</function>\n</tool_call>"
+          }
+        }
+      ]
+    },
+    "uniduplex_9b_bilingual_v3b": {
+      "model_size": "9b",
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v3b",
+      "greedy_rp105_1024_10paired": [
+        {
+          "idx": 1,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": false,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, dx=+0.053, dy=-0.181, dz=+0.269, pitch=68, yaw=12, roll=-163)\nrobot.goto(p0, dx=+0.110, dy=-0.110, dz=+0.213, pitch=78, yaw=12, roll=-159)\nrobot.goto(p0, dx=+0.138, dy=-0.038, dz=+0.130, pitch=82, yaw=-10, roll=-148)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.273, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.040, dy=-0.150, dz=+0.273, pitch=89, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.190, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280, dy=-0.310, dz=+0.260, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.280,"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 7,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": false,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(355, 839, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.103, dy=+0.314, dz=+0.301, pitch=30, yaw=12, roll=-179)\nrobot.goto(p0, dx=-0.021, dy=+0.244, dz=+0.289, pitch=69, yaw=29, roll=-156)\nrobot.goto(p0, dx=-0.011, dy=+0.159, dz=+0.159, pitch=75, yaw=40, roll=-136)\nrobot.goto(p0, pitch=87, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.143, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.081, dz=+0.142, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dz=+0.142, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dz=+0.312, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-0.011, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-0.168, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-0.325, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-0.483, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-0.640, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-0.798, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-0.955, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-1.113, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-1.270, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-1.428, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-1.585, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-1.743, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-1.900, dz=+0.471, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.160, dy=-2.058, dz=+0.471, pitch=8"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(355, 839, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(355, 839, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 14,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": false,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.wait(37)\nrobot.patch_impedance(vel_scale=1.35)\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=+0.010, dy=-0.101, dz=+0.242, pitch=30, yaw=11, roll=-179)\nrobot.goto(p0, dx=+0.012, dy=-0.038, dz=+0.159, pitch=1, yaw=0, roll=0)\nrobot.goto(p0, pitch=1, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.228, pitch=1, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.010, dy=-0.100, dz=+0.265, pitch=30, yaw=11, roll=-179)\nrobot.goto(p0, dx=+0.060, dy=-0.210, dz=+0.265, pitch=31, yaw=11, roll=-178)\np1 = live.unproject(397, 654, snap=False, som_id=4)\nrobot.goto(p1, dx=+0.257, dy=+0.086, dz=+0.228, pitch=31, yaw=11, roll=-178)\nrobot.goto(p1, dx=+0.257, dy=+0.086, dz=+0.053, pitch=31, yaw=11, roll=-178)\nrobot.wait(31)\nrobot.goto(p1, dx=+0.257, dy=+0.086, dz=+0.042, pitch=31, yaw=11, roll=-137)\nrobot.goto(p1, dx=+0.257, dy=+0.086, dz=+0.051, pitch=31, yaw=11, roll=-91)\nrobot.goto(p1, dx=+0.257, dy=+0.086, dz=+0.062, pitch=31, yaw=11, roll=-55)\nrobot.goto(p1, dx=+0.257, dy=+0.086, dz=+0.062, pitch=31, yaw=11, roll=0)\nrobot.goto(p1, dx=+0.012, dy=-0.038, dz=+0.265, pitch=31, yaw=11, roll=0)\nrobot.goto(p1, dx=+0.012, dy=-0.038, dz=+0.265, pitch=31, yaw=11, roll=-179)\nrobot.goto(p1, dx=+0.012, dy=-0.038, dz=+0.265, pitch=31, yaw=11, roll=178)\nrobot.goto(p1, dx=+0.012, dy=-0.038, dz=+0.053, pitch=31, yaw=11, roll=178)\nrobot.goto(p1, dx=+0.012, dy=-0.038, dz=+0.053, pitch=31, yaw=11, roll=179)\nrobot.goto(p1, dx=+0.012, dy=-0.038, dz=+0.053, pitch=31, yaw=11, roll=-179)\nrobot.goto(p1, dx=+0.012, dy=-0.038, dz=+0.053, pitch=31, yaw=11, roll=178)\nrobot.goto(p1, dx=+0.012, dy=-0.038, dz=+0.053, pitch=31, yaw=11, roll=-178)\nrobot.goto(p1, dx=+0.0"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 561,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 17,
+            "comment_lines": 0,
+            "api_calls": 17,
+            "motion_calls": 16,
+            "code": "p0 = live.unproject(397, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.159, dz=+0.275, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.100, dz=+0.133, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.063, dz=+0.078, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.036, dz=+0.042, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.016, dz=+0.018, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.006, pitch=0, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.010, dz=+0.053, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.035, dz=+0.109, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.063, dz=+0.145, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.088, dz=+0.163, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.110, dz=+0.163, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.133, dz=+0.142, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.150, dz=+0.091, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.150, dz=+0.010, pitch=0, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(397, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.159, dz=+0.275, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.100, dz=+0.133, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.063, dz=+0.078, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.036, dz=+0.042, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.016, dz=+0.018, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.006, pitch=0, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.010, dz=+0.053, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.035, dz=+0.109, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.063, dz=+0.145, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.088, dz=+0.163, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.110, dz=+0.163, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.133, dz=+0.142, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.150, dz=+0.091, pitch=0, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.150, dz=+0.010, pitch=0, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 23,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": true,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.023, dy=-0.078, dz=+0.312, pitch=57, yaw=15, roll=130)\nrobot.goto(p0, dx=-0.019, dy=-0.034, dz=+0.239, pitch=64, yaw=11, roll=101)\nrobot.goto(p0, dz=+0.121, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, pitch=90, yaw=-111, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.234, pitch=89, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.091, dz=+0.232, pitch=89, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx=-0.181, dy=-0.116, dz=+0.185, pitch=90, yaw=-111, roll=0)\nrobot.goto(p0, dx"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 286,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 10,
+            "code": "p0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dz=+0.236, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.249, pitch=90, yaw=0, roll=0)\nrobot.patch_impedance(vel_scale=1.00)\nrobot.goto(p0, dx=-0.131, dz=+0.192, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.131, dz=+0.192, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.131, dz=+0.192, pitch=90, yaw=-90, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dz=+0.236, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.249, pitch=90, yaw=0, roll=0)\nrobot.patch_impedance(vel_scale=1.00)\nrobot.goto(p0, dx=-0.131, dz=+0.192, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.131, dz=+0.192, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=-0.131, dz=+0.192, pitch=90, yaw=-90, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 48,
+          "task_id": "L-CARBONATE-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 1024,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": false,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.063, dy=+0.010, dz=+0.136, pitch=68, yaw=-10, roll=110)\nrobot.goto(p0, pitch=88, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dy=-0.008, dz=+0.121, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.021, dy=-0.011, dz=+0.201, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.021, dy=+0.024, dz=+0.280, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.071, dz=+0.389, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.099, dz=+0.488, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.567, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.617, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.648, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.019, dy=+0.116, dz=+0.661, pitch=87, yaw="
+          },
+          "W4_NF4_g64": {
+            "n_gen": 158,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              3
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 6,
+            "comment_lines": 0,
+            "api_calls": 6,
+            "motion_calls": 5,
+            "code": "p0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.041, dy=+0.031, dz=+0.133, pitch=68, yaw=174, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(311)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.041, dy=+0.031, dz=+0.133, pitch=68, yaw=174, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(311)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 0,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              0
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(310, 618, snap=False, som_id=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(310, 618, snap=False, som_id=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 350,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              0,
+              1
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 12,
+            "comment_lines": 0,
+            "api_calls": 12,
+            "motion_calls": 10,
+            "code": "robot.wait(34)\np0 = live.unproject(310, 618, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.243, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.161, dy=-0.019, dz=+0.292, pitch=89, yaw=0, roll=0)\np1 = live.unproject(356, 838, snap=False, som_id=1)\nrobot.goto(p1, dx=+0.010, dy=+0.292, dz=+0.300, pitch=90, yaw=0, roll=0)\nrobot.goto(p1, dx=+0.121, dy=+0.291, dz=+0.300, pitch=90, yaw=0, roll=0)\nrobot.goto(p1, dx=+0.121, dy=+0.291, dz=+0.090, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<tool_call>\n<parameter=code>\nrobot.wait(34)\np0 = live.unproject(310, 618, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.243, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.161, dy=-0.019, dz=+0.292, pitch=89, yaw=0, roll=0)\np1 = live.unproject(356, 838, snap=False, som_id=1)\nrobot.goto(p1, dx=+0.010, dy=+0.292, dz=+0.300, pitch=90, yaw=0, roll=0)\nrobot.goto(p1, dx=+0.121, dy=+0.291, dz=+0.300, pitch=90, yaw=0, roll=0)\nrobot.goto(p1, dx=+0.121, dy=+0.291, dz=+0.090, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 16,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 343,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2,
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 9,
+            "code": "p0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.040, dy=-0.079, dz=+0.300, pitch=68, yaw=0, roll=90)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.090, dy=-0.150, dz=+0.170, pitch=87, yaw=0, roll=0)\np1 = live.unproject(346, 686, snap=False, som_id=2)\nrobot.goto(p1, dx=+0.010, dz=+0.170, pitch=90, yaw=0, roll=0)\nrobot.goto(p1, dx=+0.010, dz=+0.040, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dx=+0.010, dz=+0.150, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.040, dy=-0.079, dz=+0.300, pitch=68, yaw=0, roll=90)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.090, dy=-0.150, dz=+0.170, pitch=87, yaw=0, roll=0)\np1 = live.unproject(346, 686, snap=False, som_id=2)\nrobot.goto(p1, dx=+0.010, dz=+0.170, pitch=90, yaw=0, roll=0)\nrobot.goto(p1, dx=+0.010, dz=+0.040, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dx=+0.010, dz=+0.150, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 261,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              1,
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 9,
+            "code": "p0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dz=+0.239, pitch=69, yaw=0, roll=90)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nlive.wrist_align(max_steps=3)\nrobot.gripper(\"close\")\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.241, pitch=90, yaw=0, roll=0)\np1 = live.unproject(338, 559, snap=False, som_id=1)\nrobot.goto(p1, dx=-0.021, dy=+0.038, dz=+0.237, pitch=89, yaw=0, roll=0)\nrobot.goto(p1, pitch=89, yaw=0, roll=0)\nrobot.gripper(\"open\")",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dz=+0.239, pitch=69, yaw=0, roll=90)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nlive.wrist_align(max_steps=3)\nrobot.gripper(\"close\")\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.241, pitch=90, yaw=0, roll=0)\np1 = live.unproject(338, 559, snap=False, som_id=1)\nrobot.goto(p1, dx=-0.021, dy=+0.038, dz=+0.237, pitch=89, yaw=0, roll=0)\nrobot.goto(p1, pitch=89, yaw=0, roll=0)\nrobot.gripper(\"open\")\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 32,
+          "task_id": "COLD-RETRIEVE-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 482,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 13,
+            "comment_lines": 0,
+            "api_calls": 13,
+            "motion_calls": 12,
+            "code": "p0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.021, dy=-0.098, dz=+0.336, pitch=75, yaw=15, roll=126)\nrobot.goto(p0, dx=+0.091, dy=-0.249, dz=+0.405, pitch=59, yaw=21, roll=140)\nrobot.goto(p0, dx=+0.120, dy=-0.373, dz=+0.478, pitch=50, yaw=10, roll=162)\nrobot.goto(p0, dx=+0.010, dy=-0.441, dz=+0.495, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, pitch=47, yaw=-10, roll=172)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.010, dz=+0.390, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, dx=+0.010, dy=-0.100, dz=+0.400, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, dx=+0.010, dy=-0.010, dz=+0.400, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, dx=+0.010, dz=+0.090, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, pitch=47, yaw=-10, roll=172)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.021, dy=-0.098, dz=+0.336, pitch=75, yaw=15, roll=126)\nrobot.goto(p0, dx=+0.091, dy=-0.249, dz=+0.405, pitch=59, yaw=21, roll=140)\nrobot.goto(p0, dx=+0.120, dy=-0.373, dz=+0.478, pitch=50, yaw=10, roll=162)\nrobot.goto(p0, dx=+0.010, dy=-0.441, dz=+0.495, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, pitch=47, yaw=-10, roll=172)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.010, dz=+0.390, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, dx=+0.010, dy=-0.100, dz=+0.400, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, dx=+0.010, dy=-0.010, dz=+0.400, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, dx=+0.010, dz=+0.090, pitch=47, yaw=-10, roll=172)\nrobot.goto(p0, pitch=47, yaw=-10, roll=172)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 273,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 8,
+            "comment_lines": 0,
+            "api_calls": 8,
+            "motion_calls": 7,
+            "code": "p0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.017, dy=-0.054, dz=+0.291, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.011, dy=-0.031, dz=+0.492, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.136, dy=-0.152, dz=+0.521, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.282, dy=-0.226, dz=+0.321, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.017, dy=-0.054, dz=+0.291, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.011, dy=-0.031, dz=+0.492, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.136, dy=-0.152, dz=+0.521, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.282, dy=-0.226, dz=+0.321, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 49,
+          "task_id": "L-CARBONATE-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 194,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              3
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 8,
+            "comment_lines": 0,
+            "api_calls": 8,
+            "motion_calls": 7,
+            "code": "robot.patch_impedance(vel_scale=0.55)\nrobot.patch_intercept(lead_s=0.12, gain=1.0)\np0 = live.unproject(372, 431, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.043, dy=+0.068, dz=-0.038, pitch=87, yaw=-103, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.wait(311)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\nrobot.patch_intercept(lead_s=0.12, gain=1.0)\np0 = live.unproject(372, 431, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.043, dy=+0.068, dz=-0.038, pitch=87, yaw=-103, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.wait(311)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 84,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(385, 690, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(385, 690, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 64,
+          "task_id": "R-ELECTRORECOVERY-01",
+          "regime": "regime_C_greedy_rp105_1024",
+          "BF16": {
+            "n_gen": 97,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 5,
+            "comment_lines": 0,
+            "api_calls": 5,
+            "motion_calls": 4,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(503, 400, snap=False, som_id=2)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(30)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(503, 400, snap=False, som_id=2)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(30)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              1
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(427, 657, snap=False, som_id=1)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(427, 657, snap=False, som_id=1)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        }
+      ],
+      "temp02_2048_8paired": [
+        {
+          "idx": 1,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 709,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 18,
+            "comment_lines": 0,
+            "api_calls": 18,
+            "motion_calls": 17,
+            "code": "robot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, dx=+0.053, dy=-0.185, dz=+0.269, pitch=68, yaw=107, roll=126)\nrobot.goto(p0, dx=+0.112, dy=-0.119, dz=+0.218, pitch=65, yaw=110, roll=136)\nrobot.goto(p0, dx=+0.138, dy=-0.143, dz=+0.132, pitch=70, yaw=111, roll=-126)\nrobot.goto(p0, dx=+0.140, dy=-0.141, pitch=70, yaw=-108, roll=-127)\nrobot.goto(p0, dx=+0.140, dz=+0.133, pitch=70, yaw=-108, roll=-127)\nrobot.goto(p0, pitch=69, yaw=-108, roll=178)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.218, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.138, dy=-0.143, dz=+0.218, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.350, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.015, dz=+0.350, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.350, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.145, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.010, pitch=70, yaw=-108, roll=178)\nrobot.gripper('open')\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.140, pitch=70, yaw=-108, roll=178)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, dx=+0.053, dy=-0.185, dz=+0.269, pitch=68, yaw=107, roll=126)\nrobot.goto(p0, dx=+0.112, dy=-0.119, dz=+0.218, pitch=65, yaw=110, roll=136)\nrobot.goto(p0, dx=+0.138, dy=-0.143, dz=+0.132, pitch=70, yaw=111, roll=-126)\nrobot.goto(p0, dx=+0.140, dy=-0.141, pitch=70, yaw=-108, roll=-127)\nrobot.goto(p0, dx=+0.140, dz=+0.133, pitch=70, yaw=-108, roll=-127)\nrobot.goto(p0, pitch=69, yaw=-108, roll=178)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.218, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.138, dy=-0.143, dz=+0.218, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.350, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.015, dz=+0.350, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.350, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.145, pitch=70, yaw=-108, roll=178)\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.010, pitch=70, yaw=-108, roll=178)\nrobot.gripper('open')\nrobot.goto(p0, dx=+0.140, dy=-0.141, dz=+0.140, pitch=70, yaw=-108, roll=178)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 7,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 2048,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": false,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(355, 839, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.030, dy=+0.251, dz=+0.100, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.035, dy=+0.174, dz=+0.286, pitch=81, yaw=0, roll=0)\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.242, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.254, pitch=81, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=81, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=164, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.339, pitch=89, yaw=113, roll=0)\nrobot.goto(p0, dx=+0.125, dy=-0.015, dz=+0.33"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(355, 839, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(355, 839, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 14,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 631,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              7
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 17,
+            "comment_lines": 0,
+            "api_calls": 17,
+            "motion_calls": 16,
+            "code": "robot.wait(37)\nrobot.patch_impedance(vel_scale=1.35)\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=+0.035, dy=+0.010, dz=+0.185, pitch=67, yaw=12, roll=110)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=1.00)\nrobot.goto(p0, dz=+0.235, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=+0.025, dy=+0.140, dz=+0.255, pitch=82, yaw=116, roll=0)\nrobot.goto(p0, dx=+0.135, dy=+0.280, dz=+0.275, pitch=80, yaw=159, roll=0)\nrobot.goto(p0, dx=+0.290, dy=+0.375, dz=+0.260, pitch=75, yaw=171, roll=0)\nrobot.goto(p0, dx=+0.390, dy=+0.450, dz=+0.245, pitch=70, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.445, dz=+0.190, pitch=65, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.400, dz=+0.070, pitch=66, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.390, dz=+0.010, pitch=66, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.390, dz=+0.010, pitch=66, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.390, dz=+0.010, pitch=66, yaw=179, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.wait(37)\nrobot.patch_impedance(vel_scale=1.35)\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=+0.035, dy=+0.010, dz=+0.185, pitch=67, yaw=12, roll=110)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=1.00)\nrobot.goto(p0, dz=+0.235, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=+0.025, dy=+0.140, dz=+0.255, pitch=82, yaw=116, roll=0)\nrobot.goto(p0, dx=+0.135, dy=+0.280, dz=+0.275, pitch=80, yaw=159, roll=0)\nrobot.goto(p0, dx=+0.290, dy=+0.375, dz=+0.260, pitch=75, yaw=171, roll=0)\nrobot.goto(p0, dx=+0.390, dy=+0.450, dz=+0.245, pitch=70, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.445, dz=+0.190, pitch=65, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.400, dz=+0.070, pitch=66, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.390, dz=+0.010, pitch=66, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.390, dz=+0.010, pitch=66, yaw=179, roll=0)\nrobot.goto(p0, dx=+0.415, dy=+0.390, dz=+0.010, pitch=66, yaw=179, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 263,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 8,
+            "comment_lines": 0,
+            "api_calls": 8,
+            "motion_calls": 7,
+            "code": "p0 = live.unproject(397, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.043, dy=+0.131, dz=+0.236, pitch=68, yaw=13, roll=120)\nrobot.goto(p0, dz=+0.250, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.008, dz=+0.249, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.224, dz=+0.254, pitch=89, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.224, dz=+0.051, pitch=89, yaw=-90, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(397, 654, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.043, dy=+0.131, dz=+0.236, pitch=68, yaw=13, roll=120)\nrobot.goto(p0, dz=+0.250, pitch=90, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.008, dz=+0.249, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.224, dz=+0.254, pitch=89, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.224, dz=+0.051, pitch=89, yaw=-90, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 23,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 514,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 14,
+            "comment_lines": 0,
+            "api_calls": 14,
+            "motion_calls": 13,
+            "code": "p0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.023, dy=-0.028, dz=+0.313, pitch=60, yaw=13, roll=167)\nrobot.goto(p0, dx=-0.019, dy=-0.039, dz=+0.239, pitch=35, yaw=16, roll=168)\nrobot.goto(p0, dz=+0.121, pitch=15, yaw=1, roll=168)\nrobot.goto(p0, pitch=15, yaw=0, roll=179)\nrobot.gripper('close')\nrobot.goto(p0, dx=-0.021, dz=+0.131, pitch=14, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.039, dz=+0.141, pitch=15, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.221, dz=+0.185, pitch=15, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.278, dy=-0.010, dz=+0.174, pitch=15, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.278, dy=-0.010, dz=+0.049, pitch=15, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.278, dy=-0.010, dz=+0.031, pitch=15, yaw=0, roll=180)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.278, dy=-0.010, dz=+0.209, pitch=15, yaw=0, roll=180)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.023, dy=-0.028, dz=+0.313, pitch=60, yaw=13, roll=167)\nrobot.goto(p0, dx=-0.019, dy=-0.039, dz=+0.239, pitch=35, yaw=16, roll=168)\nrobot.goto(p0, dz=+0.121, pitch=15, yaw=1, roll=168)\nrobot.goto(p0, pitch=15, yaw=0, roll=179)\nrobot.gripper('close')\nrobot.goto(p0, dx=-0.021, dz=+0.131, pitch=14, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.039, dz=+0.141, pitch=15, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.221, dz=+0.185, pitch=15, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.278, dy=-0.010, dz=+0.174, pitch=15, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.278, dy=-0.010, dz=+0.049, pitch=15, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.278, dy=-0.010, dz=+0.031, pitch=15, yaw=0, roll=180)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.278, dy=-0.010, dz=+0.209, pitch=15, yaw=0, roll=180)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 355,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 13,
+            "comment_lines": 0,
+            "api_calls": 13,
+            "motion_calls": 12,
+            "code": "p0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dz=+0.236, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.249, pitch=90, yaw=0, roll=0)\nrobot.patch_impedance(vel_scale=1.20)\nrobot.goto(p0, dx=+0.138, dz=+0.290, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.147, dy=-0.011, dz=+0.273, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.147, dy=-0.011, dz=+0.083, pitch=90, yaw=0, roll=0)\nrobot.wait(35)\nrobot.goto(p0, dx=+0.147, dy=-0.011, dz=+0.063, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dz=+0.236, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.249, pitch=90, yaw=0, roll=0)\nrobot.patch_impedance(vel_scale=1.20)\nrobot.goto(p0, dx=+0.138, dz=+0.290, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.147, dy=-0.011, dz=+0.273, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.147, dy=-0.011, dz=+0.083, pitch=90, yaw=0, roll=0)\nrobot.wait(35)\nrobot.goto(p0, dx=+0.147, dy=-0.011, dz=+0.063, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 48,
+          "task_id": "L-CARBONATE-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 407,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              3
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 10,
+            "code": "p0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.063, dy=+0.011, dz=+0.133, pitch=68, yaw=-10, roll=110)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dy=-0.008, dz=+0.198, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.025, dy=+0.076, dz=+0.279, pitch=88, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.008, dy=+0.232, dz=+0.331, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.032, dy=+0.303, dz=+0.349, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.032, dy=+0.303, dz=+0.349, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.032, dy=+0.303, dz=+0.403, pitch=90, yaw=90, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.063, dy=+0.011, dz=+0.133, pitch=68, yaw=-10, roll=110)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dy=-0.008, dz=+0.198, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.025, dy=+0.076, dz=+0.279, pitch=88, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.008, dy=+0.232, dz=+0.331, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.032, dy=+0.303, dz=+0.349, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.032, dy=+0.303, dz=+0.349, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.032, dy=+0.303, dz=+0.403, pitch=90, yaw=90, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 190,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              3
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 9,
+            "comment_lines": 0,
+            "api_calls": 9,
+            "motion_calls": 8,
+            "code": "p0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.041, dy=+0.031, dz=+0.133, pitch=68, yaw=174, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(32)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(33)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.041, dy=+0.031, dz=+0.133, pitch=68, yaw=174, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(32)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.wait(33)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 0,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              0
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(310, 618, snap=False, som_id=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(310, 618, snap=False, som_id=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 306,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              0,
+              1
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 12,
+            "comment_lines": 0,
+            "api_calls": 12,
+            "motion_calls": 10,
+            "code": "robot.wait(34)\np0 = live.unproject(310, 618, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.195, dy=+0.125, dz=+0.290, pitch=88, yaw=0, roll=0)\np1 = live.unproject(356, 838, snap=False, som_id=1)\nrobot.goto(p1, dx=+0.015, dy=+0.015, dz=+0.255, pitch=88, yaw=0, roll=0)\nrobot.goto(p1, pitch=88, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.245, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<tool_call>\n<parameter=code>\nrobot.wait(34)\np0 = live.unproject(310, 618, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.245, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.195, dy=+0.125, dz=+0.290, pitch=88, yaw=0, roll=0)\np1 = live.unproject(356, 838, snap=False, som_id=1)\nrobot.goto(p1, dx=+0.015, dy=+0.015, dz=+0.255, pitch=88, yaw=0, roll=0)\nrobot.goto(p1, pitch=88, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.245, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 16,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 419,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2,
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 13,
+            "comment_lines": 0,
+            "api_calls": 13,
+            "motion_calls": 11,
+            "code": "p0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.041, dy=-0.070, dz=+0.310, pitch=59, yaw=15, roll=127)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.232, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.095, dy=-0.195, dz=+0.279, pitch=90, yaw=90, roll=0)\np1 = live.unproject(346, 686, snap=False, som_id=2)\nrobot.goto(p1, dx=+0.105, dy=-0.011, dz=+0.288, pitch=90, yaw=90, roll=0)\nrobot.goto(p1, dx=+0.091, dy=-0.021, dz=+0.235, pitch=90, yaw=90, roll=0)\nrobot.goto(p1, dx=+0.091, dy=-0.021, dz=+0.150, pitch=90, yaw=90, roll=0)\nrobot.goto(p1, dz=+0.039, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.041, dy=-0.070, dz=+0.310, pitch=59, yaw=15, roll=127)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.232, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.095, dy=-0.195, dz=+0.279, pitch=90, yaw=90, roll=0)\np1 = live.unproject(346, 686, snap=False, som_id=2)\nrobot.goto(p1, dx=+0.105, dy=-0.011, dz=+0.288, pitch=90, yaw=90, roll=0)\nrobot.goto(p1, dx=+0.091, dy=-0.021, dz=+0.235, pitch=90, yaw=90, roll=0)\nrobot.goto(p1, dx=+0.091, dy=-0.021, dz=+0.150, pitch=90, yaw=90, roll=0)\nrobot.goto(p1, dz=+0.039, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 831,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": true,
+            "code_lines": 21,
+            "comment_lines": 0,
+            "api_calls": 21,
+            "motion_calls": 20,
+            "code": "p0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dz=+0.239, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, pitch=66, yaw=0, roll=90)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.249, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.009, dz=+0.251, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.079, dy=-0.015, dz=+0.250, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.191, dy=-0.012, dz=+0.248, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.294, dy=-0.011, dz=+0.247, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.379, dy=-0.010, dz=+0.246, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.447, dy=-0.010, dz=+0.245, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.498, dy=-0.010, dz=+0.244, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.534, dy=-0.010, dz=+0.243, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.558, dy=-0.010, dz=+0.242, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.572, dy=-0.010, dz=+0.241, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.579, dy=-0.010, dz=+0.240, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.579, dy=-0.010, dz=+0.158, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.490, dy=-0.010, dz=+0.157, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.488, dy=-0.010, dz=+0.050, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.490, dy=-0.010, dz=+0.014, pitch=66, yaw=0, roll=90)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dz=+0.239, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, pitch=66, yaw=0, roll=90)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.249, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.009, dz=+0.251, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.079, dy=-0.015, dz=+0.250, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.191, dy=-0.012, dz=+0.248, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.294, dy=-0.011, dz=+0.247, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.379, dy=-0.010, dz=+0.246, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.447, dy=-0.010, dz=+0.245, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.498, dy=-0.010, dz=+0.244, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.534, dy=-0.010, dz=+0.243, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.558, dy=-0.010, dz=+0.242, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.572, dy=-0.010, dz=+0.241, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.579, dy=-0.010, dz=+0.240, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.579, dy=-0.010, dz=+0.158, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.490, dy=-0.010, dz=+0.157, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.488, dy=-0.010, dz=+0.050, pitch=66, yaw=0, roll=90)\nrobot.goto(p0, dx=+0.490, dy=-0.010, dz=+0.014, pitch=66, yaw=0, roll=90)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 32,
+          "task_id": "COLD-RETRIEVE-01",
+          "regime": "regime_A_temp02_2048",
+          "BF16": {
+            "n_gen": 269,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              6,
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 10,
+            "comment_lines": 0,
+            "api_calls": 10,
+            "motion_calls": 8,
+            "code": "p0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.010, dy=-0.201, dz=+0.347, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.290, pitch=90, yaw=0, roll=0)\np1 = live.unproject(413, 650, snap=False, som_id=6)\nrobot.goto(p1, dz=+0.426, pitch=87, yaw=-160, roll=0)\nrobot.goto(p1, pitch=87, yaw=-160, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.426, pitch=87, yaw=-160, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.010, dy=-0.201, dz=+0.347, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.290, pitch=90, yaw=0, roll=0)\np1 = live.unproject(413, 650, snap=False, som_id=6)\nrobot.goto(p1, dz=+0.426, pitch=87, yaw=-160, roll=0)\nrobot.goto(p1, pitch=87, yaw=-160, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dz=+0.426, pitch=87, yaw=-160, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 423,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 12,
+            "comment_lines": 0,
+            "api_calls": 12,
+            "motion_calls": 11,
+            "code": "p0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.012, dy=-0.121, dz=+0.259, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, pitch=60, yaw=14, roll=101)\nrobot.gripper(\"close\")\nrobot.goto(p0, pitch=60, yaw=14, roll=101)\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.094, dy=+0.103, dz=+0.390, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, dx=+0.106, dy=+0.124, dz=+0.463, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, dx=+0.229, dy=+0.229, dz=+0.477, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, dx=+0.278, dy=+0.280, dz=+0.400, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, dx=+0.278, dy=+0.280, dz=+0.087, pitch=60, yaw=14, roll=101)\nrobot.gripper(\"open\")",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.012, dy=-0.121, dz=+0.259, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, pitch=60, yaw=14, roll=101)\nrobot.gripper(\"close\")\nrobot.goto(p0, pitch=60, yaw=14, roll=101)\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dx=+0.094, dy=+0.103, dz=+0.390, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, dx=+0.106, dy=+0.124, dz=+0.463, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, dx=+0.229, dy=+0.229, dz=+0.477, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, dx=+0.278, dy=+0.280, dz=+0.400, pitch=60, yaw=14, roll=101)\nrobot.goto(p0, dx=+0.278, dy=+0.280, dz=+0.087, pitch=60, yaw=14, roll=101)\nrobot.gripper(\"open\")\n</parameter>\n</function>\n</tool_call>"
+          }
+        }
+      ],
+      "temp06_2048_8paired": [
+        {
+          "idx": 1,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 263,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 8,
+            "comment_lines": 0,
+            "api_calls": 8,
+            "motion_calls": 7,
+            "code": "robot.patch_intercept(lead_s=0.35, gain=1.0)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, dx=+0.135, dy=-0.365, dz=+0.385, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=+0.115, dy=-0.290, dz=+0.382, pitch=88, yaw=129, roll=0)\nrobot.goto(p0, dx=+0.105, dy=-0.156, dz=+0.369, pitch=87, yaw=151, roll=0)\nrobot.goto(p0, dz=+0.157, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.35, gain=1.0)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, dx=+0.135, dy=-0.365, dz=+0.385, pitch=89, yaw=90, roll=0)\nrobot.goto(p0, dx=+0.115, dy=-0.290, dz=+0.382, pitch=88, yaw=129, roll=0)\nrobot.goto(p0, dx=+0.105, dy=-0.156, dz=+0.369, pitch=87, yaw=151, roll=0)\nrobot.goto(p0, dz=+0.157, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(390, 666, snap=False, som_id=2)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 7,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 2048,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": true,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(213, 679, snap=False, som_id=1)\nrobot.goto(p0, dx=+0.039, dy=+0.347, dz=+0.284, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.345, dz=+0.267, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, dz=+0.152, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, dz=+0.064, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.wait(46)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.034, dy=+0.344, pitch=90"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 83,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 3,
+            "comment_lines": 0,
+            "api_calls": 3,
+            "motion_calls": 2,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(355, 839, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(355, 839, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 14,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 2048,
+            "ast_ok": false,
+            "som_ok": false,
+            "som_ids": [],
+            "trunc": true,
+            "rep_loop": true,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "api_calls": 0,
+            "motion_calls": 0,
+            "code": "",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.wait(39)\nrobot.patch_impedance(vel_scale=1.35)\np0 = live.unproject(548, 535, dd=0.014, snap=True, som_id=7)\nrobot.goto(p0, dx=+0.035, dy=-0.100, dz=+0.259, pitch=30, yaw=11, roll=-170)\nrobot.goto(p0, pitch=0, yaw=-81, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.011, dy=+0.111, dz=+0.256, pitch=0, yaw=-80, roll=0)\nrobot.goto(p0, dx=+0.089, dy=+0.159, dz=+0.279, pitch=0, yaw=-81, roll=0)\nrobot.goto(p0, dx=+0.149, dy=+0.223, dz=+0.303, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.235, dy=+0.284, dz=+0.317, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.344, dy=+0.303, dz=+0.305, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.435, dy=+0.282, dz=+0.278, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.511, dy=+0.240, dz=+0.240, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.561, dy=+0.175, dz=+0.190, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.579, dy=+0.091, dz=+0.135, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.566, dy=+0.013, dz=+0.080, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.516, dy=+0.009, dz=+0.060, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.473, dy=+0.041, dz=+0.087, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.437, dy=+0.092, dz=+0.122, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.411, dy=+0.151, dz=+0.165, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.393, dy=+0.219, dz=+0.209, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.381, dy=+0.295, dz=+0.251, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.376, dy=+0.375, dz=+0.282, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.376, dy=+0.455, dz=+0.300, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.379, dy=+0.533, dz=+0.305, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.383, dy=+0.609, dz=+0.296, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.387, dy=+0.681, dz=+0.274, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.390, dy=+0.742, dz=+0.240, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.388, dy=+0.794, dz=+0.199, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.379, dy=+0.837, dz=+0.161, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.364, dy=+0.872, dz=+0.120, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.343, dy=+0.897, dz=+0.082, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.320, dy=+0.911, dz=+0.051, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.295, dy=+0.914, dz=+0.031, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.270, dy=+0.906, dz=+0.023, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.244, dy=+0.889, dz=+0.035, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.218, dy=+0.862, dz=+0.067, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.194, dy=+0.821, dz=+0.114, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.174, dy=+0.769, dz=+0.174, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.158, dy=+0.707, dz=+0.242, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.146, dy=+0.637, dz=+0.314, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.139, dy=+0.561, dz=+0.387, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.137, dy=+0.482, dz=+0.459, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.140, dy=+0.403, dz=+0.528, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.147, dy=+0.325, dz=+0.591, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.158, dy=+0.251, dz=+0.646, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.173, dy=+0.184, dz=+0.693, pitch=1, yaw=-82, roll=0)\nrobot.goto(p0, dx=+0.191, dy=+0."
+          },
+          "W4_NF4_g64": {
+            "n_gen": 380,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              3
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 14,
+            "comment_lines": 0,
+            "api_calls": 14,
+            "motion_calls": 13,
+            "code": "robot.wait(39)\np0 = live.unproject(395, 447, snap=False, som_id=3)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.18, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.13, dy=-0.16, dz=+0.20, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.15, dy=-0.25, dz=+0.22, pitch=89, yaw=0, roll=0)\nrobot.wait(20)\nrobot.goto(p0, dx=-0.16, dz=+0.13, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.20, dy=+0.02, dz=+0.26, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.23, dy=+0.14, dz=+0.32, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.18, dy=+0.29, dz=+0.36, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.wait(39)\np0 = live.unproject(395, 447, snap=False, som_id=3)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.18, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.13, dy=-0.16, dz=+0.20, pitch=88, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.15, dy=-0.25, dz=+0.22, pitch=89, yaw=0, roll=0)\nrobot.wait(20)\nrobot.goto(p0, dx=-0.16, dz=+0.13, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.20, dy=+0.02, dz=+0.26, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.23, dy=+0.14, dz=+0.32, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.18, dy=+0.29, dz=+0.36, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 23,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 294,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 10,
+            "comment_lines": 0,
+            "api_calls": 10,
+            "motion_calls": 9,
+            "code": "p0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.025, dy=+0.025, dz=+0.266, pitch=66, yaw=10, roll=110)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=1.00)\nrobot.goto(p0, dz=+0.220, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.058, dz=+0.224, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.058, dz=+0.077, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.058, dz=+0.224, pitch=90, yaw=90, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(671, 668, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.025, dy=+0.025, dz=+0.266, pitch=66, yaw=10, roll=110)\nrobot.goto(p0, pitch=90, yaw=90, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=1.00)\nrobot.goto(p0, dz=+0.220, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.058, dz=+0.224, pitch=90, yaw=90, roll=0)\nrobot.goto(p0, dx=-0.058, dz=+0.077, pitch=90, yaw=90, roll=0)\nrobot.gripper('open')\nrobot.goto(p0, dx=-0.058, dz=+0.224, pitch=90, yaw=90, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 68,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 2,
+            "comment_lines": 0,
+            "api_calls": 2,
+            "motion_calls": 1,
+            "code": "p0 = live.unproject(671, 668, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(671, 668, snap=False, som_id=4)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 48,
+          "task_id": "L-CARBONATE-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 345,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              3
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 11,
+            "comment_lines": 0,
+            "api_calls": 11,
+            "motion_calls": 10,
+            "code": "p0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.062, dy=+0.016, dz=+0.133, pitch=78, yaw=-2, roll=107)\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=-85, roll=0)\nrobot.goto(p0, pitch=90, yaw=-85, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dy=-0.009, dz=+0.129, pitch=89, yaw=-84, roll=0)\nrobot.goto(p0, dx=+0.039, dz=+0.106, pitch=89, yaw=-85, roll=0)\nrobot.goto(p0, dx=+0.062, dy=+0.039, dz=+0.056, pitch=89, yaw=-85, roll=0)\nrobot.goto(p0, dx=+0.062, dy=+0.039, dz=+0.019, pitch=89, yaw=-85, roll=0)\nrobot.wait(326)\nrobot.wait(33)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(383, 643, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.062, dy=+0.016, dz=+0.133, pitch=78, yaw=-2, roll=107)\nrobot.goto(p0, dz=+0.120, pitch=90, yaw=-85, roll=0)\nrobot.goto(p0, pitch=90, yaw=-85, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dy=-0.009, dz=+0.129, pitch=89, yaw=-84, roll=0)\nrobot.goto(p0, dx=+0.039, dz=+0.106, pitch=89, yaw=-85, roll=0)\nrobot.goto(p0, dx=+0.062, dy=+0.039, dz=+0.056, pitch=89, yaw=-85, roll=0)\nrobot.goto(p0, dx=+0.062, dy=+0.039, dz=+0.019, pitch=89, yaw=-85, roll=0)\nrobot.wait(326)\nrobot.wait(33)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 85,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              3
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 4,
+            "comment_lines": 0,
+            "api_calls": 4,
+            "motion_calls": 3,
+            "code": "p0 = live.unproject(383, 643, snap=False, som_id=3)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nlive.wrist_align(max_steps=3)\nrobot.gripper(\"open\")",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(383, 643, snap=False, som_id=3)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nlive.wrist_align(max_steps=3)\nrobot.gripper(\"open\")\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 0,
+          "task_id": "BALL-REFLECT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 892,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              1
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 22,
+            "comment_lines": 0,
+            "api_calls": 22,
+            "motion_calls": 21,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(356, 838, dd=0.014, snap=True, som_id=1)\nrobot.goto(p0, dx=+0.009, dz=+0.287, pitch=78, yaw=-2, roll=174)\nrobot.goto(p0, dz=+0.179, pitch=76, yaw=-3, roll=174)\nrobot.goto(p0, pitch=76, yaw=-3, roll=174)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.216, pitch=76, yaw=-3, roll=175)\nrobot.goto(p0, dx=+0.235, dy=+0.007, dz=+0.273, pitch=68, yaw=-10, roll=175)\nrobot.goto(p0, dx=+0.287, dy=+0.101, dz=+0.281, pitch=58, yaw=-21, roll=172)\nrobot.goto(p0, dx=+0.399, dy=+0.181, dz=+0.289, pitch=48, yaw=-31, roll=169)\nrobot.goto(p0, dx=+0.492, dy=+0.190, dz=+0.277, pitch=46, yaw=-33, roll=170)\nrobot.goto(p0, dx=+0.584, dy=+0.190, dz=+0.260, pitch=48, yaw=-33, roll=171)\nrobot.goto(p0, dx=+0.664, dy=+0.190, dz=+0.242, pitch=51, yaw=-33, roll=171)\nrobot.goto(p0, dx=+0.737, dy=+0.190, dz=+0.223, pitch=54, yaw=-33, roll=172)\nrobot.goto(p0, dx=+0.799, dy=+0.190, dz=+0.204, pitch=57, yaw=-33, roll=172)\nrobot.goto(p0, dx=+0.852, dy=+0.190, dz=+0.186, pitch=60, yaw=-33, roll=173)\nrobot.goto(p0, dx=+0.899, dy=+0.190, dz=+0.167, pitch=63, yaw=-33, roll=173)\nrobot.goto(p0, dx=+0.939, dy=+0.190, dz=+0.148, pitch=66, yaw=-33, roll=174)\nrobot.goto(p0, dx=+0.972, dy=+0.190, dz=+0.129, pitch=69, yaw=-33, roll=174)\nrobot.goto(p0, dx=+1.004, dy=+0.190, dz=+0.110, pitch=72, yaw=-33, roll=175)\nrobot.goto(p0, dx=+1.031, dy=+0.190, dz=+0.090, pitch=75, yaw=-33, roll=175)\nrobot.wait(30)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(356, 838, dd=0.014, snap=True, som_id=1)\nrobot.goto(p0, dx=+0.009, dz=+0.287, pitch=78, yaw=-2, roll=174)\nrobot.goto(p0, dz=+0.179, pitch=76, yaw=-3, roll=174)\nrobot.goto(p0, pitch=76, yaw=-3, roll=174)\nrobot.gripper('close')\nrobot.goto(p0, dz=+0.216, pitch=76, yaw=-3, roll=175)\nrobot.goto(p0, dx=+0.235, dy=+0.007, dz=+0.273, pitch=68, yaw=-10, roll=175)\nrobot.goto(p0, dx=+0.287, dy=+0.101, dz=+0.281, pitch=58, yaw=-21, roll=172)\nrobot.goto(p0, dx=+0.399, dy=+0.181, dz=+0.289, pitch=48, yaw=-31, roll=169)\nrobot.goto(p0, dx=+0.492, dy=+0.190, dz=+0.277, pitch=46, yaw=-33, roll=170)\nrobot.goto(p0, dx=+0.584, dy=+0.190, dz=+0.260, pitch=48, yaw=-33, roll=171)\nrobot.goto(p0, dx=+0.664, dy=+0.190, dz=+0.242, pitch=51, yaw=-33, roll=171)\nrobot.goto(p0, dx=+0.737, dy=+0.190, dz=+0.223, pitch=54, yaw=-33, roll=172)\nrobot.goto(p0, dx=+0.799, dy=+0.190, dz=+0.204, pitch=57, yaw=-33, roll=172)\nrobot.goto(p0, dx=+0.852, dy=+0.190, dz=+0.186, pitch=60, yaw=-33, roll=173)\nrobot.goto(p0, dx=+0.899, dy=+0.190, dz=+0.167, pitch=63, yaw=-33, roll=173)\nrobot.goto(p0, dx=+0.939, dy=+0.190, dz=+0.148, pitch=66, yaw=-33, roll=174)\nrobot.goto(p0, dx=+0.972, dy=+0.190, dz=+0.129, pitch=69, yaw=-33, roll=174)\nrobot.goto(p0, dx=+1.004, dy=+0.190, dz=+0.110, pitch=72, yaw=-33, roll=175)\nrobot.goto(p0, dx=+1.031, dy=+0.190, dz=+0.090, pitch=75, yaw=-33, roll=175)\nrobot.wait(30)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 399,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              0
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 12,
+            "comment_lines": 0,
+            "api_calls": 12,
+            "motion_calls": 11,
+            "code": "p0 = live.unproject(310, 618, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, dx=+0.154, dy=+0.182, dz=+0.114, pitch=70, yaw=12, roll=-167)\nrobot.goto(p0, dx=+0.157, dy=+0.204, dz=+0.237, pitch=68, yaw=12, roll=-168)\nrobot.goto(p0, dz=+0.054, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.244, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.141, dy=+0.148, dz=+0.305, pitch=86, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.294, dy=+0.425, dz=+0.310, pitch=85, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.292, dy=+0.425, dz=+0.310, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<tool_call>\n<parameter=code>\np0 = live.unproject(310, 618, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, dx=+0.154, dy=+0.182, dz=+0.114, pitch=70, yaw=12, roll=-167)\nrobot.goto(p0, dx=+0.157, dy=+0.204, dz=+0.237, pitch=68, yaw=12, roll=-168)\nrobot.goto(p0, dz=+0.054, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.244, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.141, dy=+0.148, dz=+0.305, pitch=86, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.294, dy=+0.425, dz=+0.310, pitch=85, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.292, dy=+0.425, dz=+0.310, pitch=90, yaw=0, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 16,
+          "task_id": "BOOK-EXTRACT-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 529,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              2,
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 17,
+            "comment_lines": 0,
+            "api_calls": 17,
+            "motion_calls": 15,
+            "code": "robot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.050, dy=-0.068, dz=+0.316, pitch=66, yaw=12, roll=113)\nrobot.goto(p0, dx=-0.029, dy=-0.032, dz=+0.235, pitch=73, yaw=16, roll=101)\nrobot.goto(p0, dz=+0.174, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=1.00)\nrobot.goto(p0, dz=+0.422, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.082, dy=-0.115, dz=+0.418, pitch=83, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.196, dy=-0.393, dz=+0.309, pitch=83, yaw=0, roll=0)\np1 = live.unproject(346, 686, snap=False, som_id=2)\nrobot.goto(p1, dx=-0.107, dy=+0.103, dz=+0.299, pitch=83, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.303, pitch=83, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.036, pitch=83, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dx=-0.082, dy=+0.037, dz=+0.289, pitch=83, yaw=0, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=-0.050, dy=-0.068, dz=+0.316, pitch=66, yaw=12, roll=113)\nrobot.goto(p0, dx=-0.029, dy=-0.032, dz=+0.235, pitch=73, yaw=16, roll=101)\nrobot.goto(p0, dz=+0.174, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, pitch=90, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.patch_impedance(vel_scale=1.00)\nrobot.goto(p0, dz=+0.422, pitch=90, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.082, dy=-0.115, dz=+0.418, pitch=83, yaw=0, roll=0)\nrobot.goto(p0, dx=-0.196, dy=-0.393, dz=+0.309, pitch=83, yaw=0, roll=0)\np1 = live.unproject(346, 686, snap=False, som_id=2)\nrobot.goto(p1, dx=-0.107, dy=+0.103, dz=+0.299, pitch=83, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.303, pitch=83, yaw=0, roll=0)\nrobot.goto(p1, dz=+0.036, pitch=83, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.goto(p1, dx=-0.082, dy=+0.037, dz=+0.289, pitch=83, yaw=0, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 363,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              4
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 14,
+            "comment_lines": 0,
+            "api_calls": 14,
+            "motion_calls": 13,
+            "code": "robot.wait(52)\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper(\"close\")\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.045, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.115, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.16, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.19, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.19, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.gripper(\"open\")",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.wait(52)\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(575, 721, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, pitch=90, yaw=-90, roll=0)\nrobot.gripper(\"close\")\nrobot.patch_impedance(vel_scale=0.55)\nrobot.goto(p0, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.045, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.115, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.16, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.19, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.19, dz=+0.12, pitch=90, yaw=-90, roll=0)\nrobot.gripper(\"open\")\n</parameter>\n</function>\n</tool_call>"
+          }
+        },
+        {
+          "idx": 32,
+          "task_id": "COLD-RETRIEVE-01",
+          "regime": "regime_B_temp06_2048",
+          "BF16": {
+            "n_gen": 535,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              6
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 16,
+            "comment_lines": 0,
+            "api_calls": 16,
+            "motion_calls": 15,
+            "code": "p0 = live.unproject(413, 650, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=+0.012, dy=+0.011, dz=+0.336, pitch=57, yaw=+0.0, roll=+179)\nrobot.goto(p0, pitch=0, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, pitch=0, yaw=-90, roll=0)\nrobot.patch_impedance(vel_scale=1.35)\nrobot.goto(p0, dx=+0.056, dz=+0.370, pitch=0, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.376, dy=-0.119, dz=+0.418, pitch=1, yaw=-93, roll=0)\nrobot.goto(p0, dx=+0.454, dy=-0.700, dz=+0.302, pitch=1, yaw=-92, roll=0)\nrobot.goto(p0, dx=+0.454, dy=-0.955, dz=+0.155, pitch=1, yaw=-86, roll=0)\nrobot.goto(p0, dx=+0.450, dy=-1.072, dz=+0.096, pitch=1, yaw=-82, roll=0)\nrobot.wait(35)\nrobot.goto(p0, dx=+0.455, dy=-1.070, dz=+0.137, pitch=0, yaw=-80, roll=0)\nrobot.goto(p0, dx=+0.454, dy=-1.070, dz=+0.032, pitch=0, yaw=-80, roll=0)\nrobot.goto(p0, dx=+0.455, dy=-1.069, dz=+0.027, pitch=0, yaw=-80, roll=0)\nrobot.gripper('open')",
+            "raw_txt": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(413, 650, dd=0.014, snap=True, som_id=6)\nrobot.goto(p0, dx=+0.012, dy=+0.011, dz=+0.336, pitch=57, yaw=+0.0, roll=+179)\nrobot.goto(p0, pitch=0, yaw=-90, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, pitch=0, yaw=-90, roll=0)\nrobot.patch_impedance(vel_scale=1.35)\nrobot.goto(p0, dx=+0.056, dz=+0.370, pitch=0, yaw=-90, roll=0)\nrobot.goto(p0, dx=+0.376, dy=-0.119, dz=+0.418, pitch=1, yaw=-93, roll=0)\nrobot.goto(p0, dx=+0.454, dy=-0.700, dz=+0.302, pitch=1, yaw=-92, roll=0)\nrobot.goto(p0, dx=+0.454, dy=-0.955, dz=+0.155, pitch=1, yaw=-86, roll=0)\nrobot.goto(p0, dx=+0.450, dy=-1.072, dz=+0.096, pitch=1, yaw=-82, roll=0)\nrobot.wait(35)\nrobot.goto(p0, dx=+0.455, dy=-1.070, dz=+0.137, pitch=0, yaw=-80, roll=0)\nrobot.goto(p0, dx=+0.454, dy=-1.070, dz=+0.032, pitch=0, yaw=-80, roll=0)\nrobot.goto(p0, dx=+0.455, dy=-1.069, dz=+0.027, pitch=0, yaw=-80, roll=0)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+          },
+          "W4_NF4_g64": {
+            "n_gen": 165,
+            "ast_ok": true,
+            "som_ok": true,
+            "som_ids": [
+              8
+            ],
+            "trunc": false,
+            "rep_loop": false,
+            "code_lines": 5,
+            "comment_lines": 0,
+            "api_calls": 5,
+            "motion_calls": 4,
+            "code": "p0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.017, dz=+0.281, pitch=60, yaw=-165, roll=0)\nrobot.goto(p0, pitch=60, yaw=-165, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.025, dz=+0.338, pitch=60, yaw=-165, roll=0)",
+            "raw_txt": "<tool_call>\n<function=python>\n<tool_call>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.017, dz=+0.281, pitch=60, yaw=-165, roll=0)\nrobot.goto(p0, pitch=60, yaw=-165, roll=0)\nrobot.gripper('close')\nrobot.goto(p0, dx=+0.025, dz=+0.338, pitch=60, yaw=-165, roll=0)\n</parameter>\n</function>\n</tool_call>"
+          }
+        }
+      ]
+    }
+  }
+}

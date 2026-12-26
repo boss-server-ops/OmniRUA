@@ -1,0 +1,244 @@
+{
+  "gpu": "NVIDIA H20F",
+  "B3_checkD_unbiased": {
+    "9B_BF16": {
+      "n": 64,
+      "wo_checkD_hallucination_yes_pct": 87.5,
+      "wo_checkD_no_pct": 12.5,
+      "wo_checkD_other_pct": 0.0,
+      "with_checkD_hallucination_yes_pct": 0.0,
+      "with_checkD_no_pct": 100.0,
+      "with_checkD_other_pct": 0.0,
+      "rank0_samples": [
+        {
+          "idx": 0,
+          "b_kw": "towel",
+          "noD_verdict": "YES",
+          "noD_raw": "YES",
+          "withD_verdict": "NO",
+          "withD_raw": "NO"
+        },
+        {
+          "idx": 8,
+          "b_kw": "towel",
+          "noD_verdict": "YES",
+          "noD_raw": "YES",
+          "withD_verdict": "NO",
+          "withD_raw": "NO"
+        },
+        {
+          "idx": 16,
+          "b_kw": "towel",
+          "noD_verdict": "YES",
+          "noD_raw": "YES",
+          "withD_verdict": "NO",
+          "withD_raw": "NO"
+        }
+      ]
+    },
+    "27B_BF16": {
+      "n": 64,
+      "wo_checkD_hallucination_yes_pct": 100.0,
+      "wo_checkD_no_pct": 0.0,
+      "wo_checkD_other_pct": 0.0,
+      "with_checkD_hallucination_yes_pct": 0.0,
+      "with_checkD_no_pct": 100.0,
+      "with_checkD_other_pct": 0.0,
+      "rank0_samples": [
+        {
+          "idx": 0,
+          "b_kw": "towel",
+          "noD_verdict": "YES",
+          "noD_raw": "YES",
+          "withD_verdict": "NO",
+          "withD_raw": "NO"
+        },
+        {
+          "idx": 8,
+          "b_kw": "towel",
+          "noD_verdict": "YES",
+          "noD_raw": "YES",
+          "withD_verdict": "NO",
+          "withD_raw": "NO"
+        },
+        {
+          "idx": 16,
+          "b_kw": "towel",
+          "noD_verdict": "YES",
+          "noD_raw": "YES",
+          "withD_verdict": "NO",
+          "withD_raw": "NO"
+        }
+      ]
+    }
+  },
+  "B4_audit_1024": {
+    "9B_BF16": {
+      "tag": "9B_BF16",
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v2",
+      "bnb_nf4": false,
+      "bnb_err": null,
+      "vram_gb": 17.53,
+      "n": 96,
+      "avg_tokens_1024cap": 462.0,
+      "at_512": {
+        "xml_pct": 100.0,
+        "ast_pct": 69.79,
+        "som_pct": 70.83,
+        "trunc_pct": 29.17
+      },
+      "at_1024": {
+        "xml_pct": 100.0,
+        "ast_pct": 83.33,
+        "som_pct": 84.38,
+        "trunc_pct": 15.62
+      }
+    },
+    "9B_NF4": {
+      "tag": "9B_NF4",
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v2",
+      "bnb_nf4": false,
+      "bnb_err": "No module named 'bitsandbytes'",
+      "vram_gb": 7.96,
+      "n": 96,
+      "avg_tokens_1024cap": 257.5,
+      "at_512": {
+        "xml_pct": 100.0,
+        "ast_pct": 90.62,
+        "som_pct": 90.62,
+        "trunc_pct": 9.38
+      },
+      "at_1024": {
+        "xml_pct": 100.0,
+        "ast_pct": 92.71,
+        "som_pct": 92.71,
+        "trunc_pct": 7.29
+      }
+    },
+    "27B_BF16": {
+      "tag": "27B_BF16",
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v2",
+      "bnb_nf4": false,
+      "bnb_err": null,
+      "vram_gb": 50.96,
+      "n": 96,
+      "avg_tokens_1024cap": 414.8,
+      "at_512": {
+        "xml_pct": 100.0,
+        "ast_pct": 75.0,
+        "som_pct": 73.96,
+        "trunc_pct": 26.04
+      },
+      "at_1024": {
+        "xml_pct": 100.0,
+        "ast_pct": 82.29,
+        "som_pct": 81.25,
+        "trunc_pct": 17.71
+      }
+    },
+    "27B_NF4": {
+      "tag": "27B_NF4",
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v2",
+      "bnb_nf4": false,
+      "bnb_err": "No module named 'bitsandbytes'",
+      "vram_gb": 17.28,
+      "n": 96,
+      "avg_tokens_1024cap": 217.1,
+      "at_512": {
+        "xml_pct": 100.0,
+        "ast_pct": 94.79,
+        "som_pct": 94.79,
+        "trunc_pct": 5.21
+      },
+      "at_1024": {
+        "xml_pct": 100.0,
+        "ast_pct": 94.79,
+        "som_pct": 94.79,
+        "trunc_pct": 5.21
+      }
+    },
+    "27B_P3A_BF16": {
+      "tag": "27B_P3A_BF16",
+      "ckpt": "p3a_ee32_spatial_topk8_27b",
+      "bnb_nf4": false,
+      "bnb_err": null,
+      "vram_gb": 50.96,
+      "n": 96,
+      "avg_tokens_1024cap": 409.9,
+      "at_512": {
+        "xml_pct": 100.0,
+        "ast_pct": 70.83,
+        "som_pct": 69.79,
+        "trunc_pct": 29.17
+      },
+      "at_1024": {
+        "xml_pct": 100.0,
+        "ast_pct": 85.42,
+        "som_pct": 84.38,
+        "trunc_pct": 14.58
+      }
+    }
+  },
+  "B4_27b_bf16_vs_nf4_fail_samples": [
+    {
+      "idx": 0,
+      "task_id": "BALL-REFLECT-01",
+      "bf16": {
+        "task_id": "BALL-REFLECT-01",
+        "n_gen": 1024,
+        "ast_512": false,
+        "ast_1024": false,
+        "head": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(422, 591, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=+0.041, dy=+0.051, dz=+0.178, pitch=68, yaw=-13, roll=113)\nrobot.goto(p0, dz=+0.099, pitch=90,",
+        "tail": ".085, dz=+0.002, pitch=80, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.172, dy=+0.085, dz=+0.001, pitch=80, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.172, dy=+0.085, dz=+0.000, pitch=80, yaw=0, roll=0)\nrobot.goto(p0, dx=+0.172, dy=+0."
+      },
+      "nf4": {
+        "task_id": "BALL-REFLECT-01",
+        "n_gen": 156,
+        "ast_512": true,
+        "ast_1024": true,
+        "head": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=1.00)\np0 = live.unproject(559, 846, dd=0.014, snap=True, som_id=4)\nrobot.goto(p0, dx=+0.040, dy=-0.015, dz=+0.220, pitch=89, yaw=0, roll=0)\nr",
+        "tail": " som_id=4)\nrobot.goto(p0, dx=+0.040, dy=-0.015, dz=+0.220, pitch=89, yaw=0, roll=0)\nrobot.goto(p0, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(1)\nrobot.gripper('open')\n</parameter>\n</function>\n</tool_call>"
+      }
+    },
+    {
+      "idx": 24,
+      "task_id": "BOOK-EXTRACT-01",
+      "bf16": {
+        "task_id": "BOOK-EXTRACT-01",
+        "n_gen": 1024,
+        "ast_512": false,
+        "ast_1024": false,
+        "head": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_impedance(vel_scale=0.55)\np0 = live.unproject(516, 574, dd=0.014, snap=True, som_id=3)\nrobot.goto(p0, dx=-0.010, dy=+0.011, dz=+0.170, pitch=1, yaw=0, roll=180)\n",
+        "tail": ")\nrobot.goto(p0, dx=-0.370, dy=+0.011, dz=+0.170, pitch=1, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.390, dy=+0.011, dz=+0.170, pitch=1, yaw=0, roll=180)\nrobot.goto(p0, dx=-0.410, dy=+0.011, dz=+0.170, pitch=1, yaw=0, roll=1"
+      },
+      "nf4": {
+        "task_id": "BOOK-EXTRACT-01",
+        "n_gen": 222,
+        "ast_512": true,
+        "ast_1024": true,
+        "head": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(191, 579, dd=0.014, snap=True, som_id=0)\nrobot.goto(p0, dx=-0.040, dy=+0.273, dz=+0.155, pitch=89, yaw=0, ro",
+        "tail": " dy=+0.110, dz=+0.075, pitch=89, yaw=0, roll=0)\nrobot.gripper('close')\nrobot.wait(3)\nrobot.goto(p0, dy=+0.130, dz=+0.015, pitch=89, yaw=0, roll=0)\nrobot.gripper('open')\nrobot.wait(2)\n</parameter>\n</function>\n</tool_call>"
+      }
+    },
+    {
+      "idx": 32,
+      "task_id": "COLD-RETRIEVE-01",
+      "bf16": {
+        "task_id": "COLD-RETRIEVE-01",
+        "n_gen": 1024,
+        "ast_512": false,
+        "ast_1024": false,
+        "head": "<tool_call>\n<function=python>\n<parameter=code>\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=-0.017, dy=-0.072, dz=+0.244, pitch=65, yaw=10, roll=-169)\nrobot.goto(p0, dx=-0.020, dy=+0.012",
+        "tail": "9, dy=+0.299, dz=+0.349, pitch=66, yaw=10, roll=-165)\nrobot.goto(p0, dx=+0.492, dy=+0.299, dz=+0.349, pitch=66, yaw=10, roll=-165)\nrobot.goto(p0, dx=+0.545, dy=+0.299, dz=+0.349, pitch=66, yaw=10, roll=-165)\nrobot.goto(p"
+      },
+      "nf4": {
+        "task_id": "COLD-RETRIEVE-01",
+        "n_gen": 129,
+        "ast_512": true,
+        "ast_1024": true,
+        "head": "<tool_call>\n<function=python>\n<parameter=code>\nrobot.patch_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.094, dy=-0.129, dz=+0.238, pitch=89, yaw=0, ro",
+        "tail": "_intercept(lead_s=0.25, gain=1.0)\np0 = live.unproject(639, 575, dd=0.014, snap=True, som_id=8)\nrobot.goto(p0, dx=+0.094, dy=-0.129, dz=+0.238, pitch=89, yaw=0, roll=0)\nrobot.wait(35)\n</parameter>\n</function>\n</tool_call>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "gpu": "NVIDIA H20F",
+  "rejection_sampling_attempted": 289,
+  "rejection_sampling_accept_pct": 88.58,
+  "clean_teacher_accepted": 256,
+  "clean_teacher_aligned": 256,
+  "learned_tanh_gates": [
+    0.0102,
+    0.0072
+  ],
+  "final_kl3": 0.0199,
+  "unseen96_by_K": {
+    "1": {
+      "ppl": 1.5883,
+      "xml_pct": 100.0,
+      "ast_pct": 82.29,
+      "som_pct": 81.25,
+      "avg_tokens": 268.6,
+      "n": 96
+    },
+    "2": {
+      "ppl": 1.5879,
+      "xml_pct": 100.0,
+      "ast_pct": 84.38,
+      "som_pct": 83.33,
+      "avg_tokens": 259.3,
+      "n": 96
+    },
+    "3": {
+      "ppl": 1.5885,
+      "xml_pct": 100.0,
+      "ast_pct": 80.21,
+      "som_pct": 79.17,
+      "avg_tokens": 273.6,
+      "n": 96
+    }
+  },
+  "internal_gain_best_vs_k1_pp": 2.09,
+  "net_vs_base_k1_80_5_pp": 3.88,
+  "promotion_gate_verdict": "FAIL_KEEP_LOOP_OFF"
+}

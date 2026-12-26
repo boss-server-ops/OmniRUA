@@ -1,0 +1,833 @@
+{
+  "experiment": "remedy_pack4_fair_audit",
+  "jobs": {
+    "9b": "job-q823pc9cka",
+    "27b": "job-kuyafzib76"
+  },
+  "gpu": "NVIDIA H20F",
+  "libero_env_check_b200": {
+    "mujoco": "unavailable (ModuleNotFoundError: No module named 'mujoco')",
+    "robosuite": "unavailable (ModuleNotFoundError: No module named 'robosuite')",
+    "libero": "unavailable (ModuleNotFoundError: No module named 'libero')"
+  },
+  "models": {
+    "uniduplex_9b_bilingual_v3b": {
+      "model_size": "9b",
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v3b",
+      "gpu": "NVIDIA H20F",
+      "libero_env_check": {
+        "mujoco": "unavailable (ModuleNotFoundError: No module named 'mujoco')",
+        "robosuite": "unavailable (ModuleNotFoundError: No module named 'robosuite')",
+        "libero": "unavailable (ModuleNotFoundError: No module named 'libero')"
+      },
+      "vram_gb": {
+        "BF16": 17.63,
+        "W4_NF4_g64": 7.96
+      },
+      "regimes": {
+        "regime_A_temp02_2048": {
+          "decode_config": {
+            "do_sample": true,
+            "temperature": 0.2,
+            "top_p": 0.95,
+            "top_k": 20,
+            "repetition_penalty": 1.0,
+            "max_new_tokens": 2048
+          },
+          "BF16": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 82.29,
+            "som_pct": 83.33,
+            "trunc_pct": 16.67,
+            "rep_loop_pct": 14.58,
+            "avg_tokens": 631.8,
+            "median_tokens": 386.0,
+            "p95_tokens": 2048,
+            "n_ast_valid": 79,
+            "avg_tokens_valid_only": 348.6,
+            "median_tokens_valid_only": 339,
+            "avg_code_lines": 10.95,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 54.6,
+            "avg_api_calls": 10.95,
+            "avg_nonbuiltin_calls": 10.95,
+            "avg_motion_calls": 9.68,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                558
+              ],
+              [
+                "robot.gripper",
+                106
+              ],
+              [
+                "live.unproject",
+                100
+              ],
+              [
+                "robot.wait",
+                54
+              ],
+              [
+                "robot.patch_impedance",
+                38
+              ],
+              [
+                "robot.patch_intercept",
+                9
+              ]
+            ]
+          },
+          "W4_NF4_g64": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 94.79,
+            "som_pct": 94.79,
+            "trunc_pct": 5.21,
+            "rep_loop_pct": 3.12,
+            "avg_tokens": 313.6,
+            "median_tokens": 209.0,
+            "p95_tokens": 2048,
+            "n_ast_valid": 91,
+            "avg_tokens_valid_only": 218.3,
+            "median_tokens_valid_only": 195,
+            "avg_code_lines": 8.04,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.7,
+            "avg_api_calls": 8.04,
+            "avg_nonbuiltin_calls": 8.04,
+            "avg_motion_calls": 6.88,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                368
+              ],
+              [
+                "robot.gripper",
+                110
+              ],
+              [
+                "live.unproject",
+                106
+              ],
+              [
+                "robot.patch_impedance",
+                82
+              ],
+              [
+                "robot.wait",
+                55
+              ],
+              [
+                "robot.patch_intercept",
+                11
+              ]
+            ]
+          },
+          "paired_bf16_vs_nf4": {
+            "n_tasks": 96,
+            "both_valid_pct": 77.08,
+            "bf16_only_pct": 5.21,
+            "nf4_only_pct": 17.71,
+            "neither_valid_pct": 0.0,
+            "bf16_truncated_but_nf4_valid_count": 16,
+            "n_both_valid": 74,
+            "som_id_exact_match_pct": 45.95,
+            "som_id_exact_match_nonempty_pct": 45.95,
+            "som_id_jaccard": 0.5586,
+            "motion_call_ratio_mean": 0.955,
+            "motion_call_ratio_median": 0.75,
+            "code_line_ratio_mean": 0.893,
+            "code_line_ratio_median": 0.782,
+            "comment_line_ratio_median": null,
+            "token_ratio_median": 0.656,
+            "paired_bf16_avg_motion_calls": 9.58,
+            "paired_nf4_avg_motion_calls": 6.84,
+            "paired_bf16_avg_code_lines": 10.85,
+            "paired_nf4_avg_code_lines": 7.99,
+            "paired_bf16_avg_comment_lines": 0.0,
+            "paired_nf4_avg_comment_lines": 0.0
+          }
+        },
+        "regime_B_temp06_2048": {
+          "decode_config": {
+            "do_sample": true,
+            "temperature": 0.6,
+            "top_p": 0.95,
+            "top_k": 20,
+            "repetition_penalty": 1.0,
+            "max_new_tokens": 2048
+          },
+          "BF16": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 82.29,
+            "som_pct": 81.25,
+            "trunc_pct": 15.62,
+            "rep_loop_pct": 5.21,
+            "avg_tokens": 643.3,
+            "median_tokens": 409.5,
+            "p95_tokens": 2048,
+            "n_ast_valid": 79,
+            "avg_tokens_valid_only": 387.3,
+            "median_tokens_valid_only": 345,
+            "avg_code_lines": 11.95,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.1,
+            "avg_api_calls": 11.95,
+            "avg_nonbuiltin_calls": 11.95,
+            "avg_motion_calls": 10.72,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                623
+              ],
+              [
+                "robot.gripper",
+                106
+              ],
+              [
+                "live.unproject",
+                97
+              ],
+              [
+                "robot.wait",
+                62
+              ],
+              [
+                "robot.patch_impedance",
+                45
+              ],
+              [
+                "robot.patch_intercept",
+                10
+              ],
+              [
+                "robot.home",
+                1
+              ]
+            ]
+          },
+          "W4_NF4_g64": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 96.88,
+            "som_pct": 96.88,
+            "trunc_pct": 2.08,
+            "rep_loop_pct": 1.04,
+            "avg_tokens": 261.1,
+            "median_tokens": 197.5,
+            "p95_tokens": 529,
+            "n_ast_valid": 93,
+            "avg_tokens_valid_only": 221.3,
+            "median_tokens_valid_only": 191,
+            "avg_code_lines": 8.22,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 56.2,
+            "avg_api_calls": 8.22,
+            "avg_nonbuiltin_calls": 8.22,
+            "avg_motion_calls": 7.03,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                377
+              ],
+              [
+                "robot.gripper",
+                121
+              ],
+              [
+                "live.unproject",
+                110
+              ],
+              [
+                "robot.patch_impedance",
+                78
+              ],
+              [
+                "robot.wait",
+                62
+              ],
+              [
+                "robot.patch_intercept",
+                13
+              ],
+              [
+                "live.wrist_align",
+                2
+              ],
+              [
+                "robot.home",
+                1
+              ]
+            ]
+          },
+          "paired_bf16_vs_nf4": {
+            "n_tasks": 96,
+            "both_valid_pct": 79.17,
+            "bf16_only_pct": 3.12,
+            "nf4_only_pct": 17.71,
+            "neither_valid_pct": 0.0,
+            "bf16_truncated_but_nf4_valid_count": 15,
+            "n_both_valid": 76,
+            "som_id_exact_match_pct": 35.53,
+            "som_id_exact_match_nonempty_pct": 35.53,
+            "som_id_jaccard": 0.4232,
+            "motion_call_ratio_mean": 0.934,
+            "motion_call_ratio_median": 0.694,
+            "code_line_ratio_mean": 0.895,
+            "code_line_ratio_median": 0.757,
+            "comment_line_ratio_median": null,
+            "token_ratio_median": 0.637,
+            "paired_bf16_avg_motion_calls": 10.8,
+            "paired_nf4_avg_motion_calls": 7.01,
+            "paired_bf16_avg_code_lines": 12.04,
+            "paired_nf4_avg_code_lines": 8.2,
+            "paired_bf16_avg_comment_lines": 0.0,
+            "paired_nf4_avg_comment_lines": 0.0
+          }
+        },
+        "regime_C_greedy_rp105_1024": {
+          "decode_config": {
+            "do_sample": false,
+            "repetition_penalty": 1.05,
+            "max_new_tokens": 1024
+          },
+          "BF16": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 92.71,
+            "som_pct": 92.71,
+            "trunc_pct": 7.29,
+            "rep_loop_pct": 4.17,
+            "avg_tokens": 409.5,
+            "median_tokens": 382.5,
+            "p95_tokens": 1024,
+            "n_ast_valid": 89,
+            "avg_tokens_valid_only": 361.1,
+            "median_tokens_valid_only": 366,
+            "avg_code_lines": 11.16,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.4,
+            "avg_api_calls": 11.16,
+            "avg_nonbuiltin_calls": 11.16,
+            "avg_motion_calls": 9.78,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                639
+              ],
+              [
+                "robot.gripper",
+                124
+              ],
+              [
+                "live.unproject",
+                123
+              ],
+              [
+                "robot.wait",
+                51
+              ],
+              [
+                "robot.patch_impedance",
+                44
+              ],
+              [
+                "robot.patch_intercept",
+                12
+              ]
+            ]
+          },
+          "W4_NF4_g64": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 98.96,
+            "som_pct": 97.92,
+            "trunc_pct": 1.04,
+            "rep_loop_pct": 1.04,
+            "avg_tokens": 206.4,
+            "median_tokens": 151.5,
+            "p95_tokens": 561,
+            "n_ast_valid": 95,
+            "avg_tokens_valid_only": 197.7,
+            "median_tokens_valid_only": 147,
+            "avg_code_lines": 6.95,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.5,
+            "avg_api_calls": 6.95,
+            "avg_nonbuiltin_calls": 6.95,
+            "avg_motion_calls": 5.8,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                343
+              ],
+              [
+                "live.unproject",
+                109
+              ],
+              [
+                "robot.gripper",
+                97
+              ],
+              [
+                "robot.patch_impedance",
+                72
+              ],
+              [
+                "robot.wait",
+                26
+              ],
+              [
+                "robot.patch_intercept",
+                10
+              ],
+              [
+                "live.wrist_align",
+                3
+              ]
+            ]
+          },
+          "paired_bf16_vs_nf4": {
+            "n_tasks": 96,
+            "both_valid_pct": 91.67,
+            "bf16_only_pct": 1.04,
+            "nf4_only_pct": 7.29,
+            "neither_valid_pct": 0.0,
+            "bf16_truncated_but_nf4_valid_count": 7,
+            "n_both_valid": 88,
+            "som_id_exact_match_pct": 35.23,
+            "som_id_exact_match_nonempty_pct": 35.23,
+            "som_id_jaccard": 0.4773,
+            "motion_call_ratio_mean": 0.696,
+            "motion_call_ratio_median": 0.517,
+            "code_line_ratio_mean": 0.701,
+            "code_line_ratio_median": 0.6,
+            "comment_line_ratio_median": null,
+            "token_ratio_median": 0.506,
+            "paired_bf16_avg_motion_calls": 9.7,
+            "paired_nf4_avg_motion_calls": 5.74,
+            "paired_bf16_avg_code_lines": 11.09,
+            "paired_nf4_avg_code_lines": 6.89,
+            "paired_bf16_avg_comment_lines": 0.0,
+            "paired_nf4_avg_comment_lines": 0.0
+          }
+        }
+      }
+    },
+    "uniduplex_27b_bilingual_v3b": {
+      "model_size": "27b",
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v3b",
+      "gpu": "NVIDIA H20F",
+      "libero_env_check": {
+        "mujoco": "unavailable (ModuleNotFoundError: No module named 'mujoco')",
+        "robosuite": "unavailable (ModuleNotFoundError: No module named 'robosuite')",
+        "libero": "unavailable (ModuleNotFoundError: No module named 'libero')"
+      },
+      "vram_gb": {
+        "BF16": 51.06,
+        "W4_NF4_g64": 17.28
+      },
+      "regimes": {
+        "regime_A_temp02_2048": {
+          "decode_config": {
+            "do_sample": true,
+            "temperature": 0.2,
+            "top_p": 0.95,
+            "top_k": 20,
+            "repetition_penalty": 1.0,
+            "max_new_tokens": 2048
+          },
+          "BF16": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 87.5,
+            "som_pct": 86.46,
+            "trunc_pct": 12.5,
+            "rep_loop_pct": 6.25,
+            "avg_tokens": 536.7,
+            "median_tokens": 345.5,
+            "p95_tokens": 2048,
+            "n_ast_valid": 84,
+            "avg_tokens_valid_only": 320.8,
+            "median_tokens_valid_only": 307.0,
+            "avg_code_lines": 10.14,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.0,
+            "avg_api_calls": 10.14,
+            "avg_nonbuiltin_calls": 10.14,
+            "avg_motion_calls": 8.98,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                534
+              ],
+              [
+                "live.unproject",
+                98
+              ],
+              [
+                "robot.gripper",
+                95
+              ],
+              [
+                "robot.wait",
+                80
+              ],
+              [
+                "robot.patch_impedance",
+                39
+              ],
+              [
+                "robot.patch_intercept",
+                6
+              ]
+            ]
+          },
+          "W4_NF4_g64": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 93.75,
+            "som_pct": 93.75,
+            "trunc_pct": 6.25,
+            "rep_loop_pct": 2.08,
+            "avg_tokens": 300.3,
+            "median_tokens": 169.0,
+            "p95_tokens": 2048,
+            "n_ast_valid": 90,
+            "avg_tokens_valid_only": 183.8,
+            "median_tokens_valid_only": 166.0,
+            "avg_code_lines": 7.1,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.0,
+            "avg_api_calls": 7.1,
+            "avg_nonbuiltin_calls": 7.1,
+            "avg_motion_calls": 6.01,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                235
+              ],
+              [
+                "robot.gripper",
+                167
+              ],
+              [
+                "robot.wait",
+                103
+              ],
+              [
+                "live.unproject",
+                98
+              ],
+              [
+                "robot.patch_impedance",
+                22
+              ],
+              [
+                "robot.patch_intercept",
+                14
+              ]
+            ]
+          },
+          "paired_bf16_vs_nf4": {
+            "n_tasks": 96,
+            "both_valid_pct": 83.33,
+            "bf16_only_pct": 4.17,
+            "nf4_only_pct": 10.42,
+            "neither_valid_pct": 2.08,
+            "bf16_truncated_but_nf4_valid_count": 10,
+            "n_both_valid": 80,
+            "som_id_exact_match_pct": 52.5,
+            "som_id_exact_match_nonempty_pct": 52.5,
+            "som_id_jaccard": 0.5979,
+            "motion_call_ratio_mean": 1.018,
+            "motion_call_ratio_median": 0.75,
+            "code_line_ratio_mean": 0.935,
+            "code_line_ratio_median": 0.753,
+            "comment_line_ratio_median": null,
+            "token_ratio_median": 0.653,
+            "paired_bf16_avg_motion_calls": 9.04,
+            "paired_nf4_avg_motion_calls": 5.94,
+            "paired_bf16_avg_code_lines": 10.21,
+            "paired_nf4_avg_code_lines": 7.03,
+            "paired_bf16_avg_comment_lines": 0.0,
+            "paired_nf4_avg_comment_lines": 0.0
+          }
+        },
+        "regime_B_temp06_2048": {
+          "decode_config": {
+            "do_sample": true,
+            "temperature": 0.6,
+            "top_p": 0.95,
+            "top_k": 20,
+            "repetition_penalty": 1.0,
+            "max_new_tokens": 2048
+          },
+          "BF16": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 90.62,
+            "som_pct": 88.54,
+            "trunc_pct": 9.38,
+            "rep_loop_pct": 7.29,
+            "avg_tokens": 476.5,
+            "median_tokens": 324.5,
+            "p95_tokens": 2048,
+            "n_ast_valid": 87,
+            "avg_tokens_valid_only": 313.9,
+            "median_tokens_valid_only": 290,
+            "avg_code_lines": 10.26,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.0,
+            "avg_api_calls": 10.26,
+            "avg_nonbuiltin_calls": 10.26,
+            "avg_motion_calls": 9.0,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                534
+              ],
+              [
+                "live.unproject",
+                110
+              ],
+              [
+                "robot.gripper",
+                110
+              ],
+              [
+                "robot.wait",
+                86
+              ],
+              [
+                "robot.patch_impedance",
+                47
+              ],
+              [
+                "robot.patch_intercept",
+                6
+              ]
+            ]
+          },
+          "W4_NF4_g64": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 98.96,
+            "som_pct": 98.96,
+            "trunc_pct": 1.04,
+            "rep_loop_pct": 1.04,
+            "avg_tokens": 209.1,
+            "median_tokens": 170.0,
+            "p95_tokens": 434,
+            "n_ast_valid": 95,
+            "avg_tokens_valid_only": 189.7,
+            "median_tokens_valid_only": 170,
+            "avg_code_lines": 7.33,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.0,
+            "avg_api_calls": 7.33,
+            "avg_nonbuiltin_calls": 7.32,
+            "avg_motion_calls": 6.21,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                263
+              ],
+              [
+                "robot.gripper",
+                163
+              ],
+              [
+                "robot.wait",
+                106
+              ],
+              [
+                "live.unproject",
+                105
+              ],
+              [
+                "robot.patch_impedance",
+                33
+              ],
+              [
+                "robot.patch_intercept",
+                24
+              ],
+              [
+                "print",
+                1
+              ],
+              [
+                "robot.home",
+                1
+              ]
+            ]
+          },
+          "paired_bf16_vs_nf4": {
+            "n_tasks": 96,
+            "both_valid_pct": 89.58,
+            "bf16_only_pct": 1.04,
+            "nf4_only_pct": 9.38,
+            "neither_valid_pct": 0.0,
+            "bf16_truncated_but_nf4_valid_count": 9,
+            "n_both_valid": 86,
+            "som_id_exact_match_pct": 41.86,
+            "som_id_exact_match_nonempty_pct": 41.86,
+            "som_id_jaccard": 0.4942,
+            "motion_call_ratio_mean": 1.189,
+            "motion_call_ratio_median": 0.866,
+            "code_line_ratio_mean": 1.026,
+            "code_line_ratio_median": 0.875,
+            "comment_line_ratio_median": null,
+            "token_ratio_median": 0.737,
+            "paired_bf16_avg_motion_calls": 8.98,
+            "paired_nf4_avg_motion_calls": 6.07,
+            "paired_bf16_avg_code_lines": 10.24,
+            "paired_nf4_avg_code_lines": 7.19,
+            "paired_bf16_avg_comment_lines": 0.0,
+            "paired_nf4_avg_comment_lines": 0.0
+          }
+        },
+        "regime_C_greedy_rp105_1024": {
+          "decode_config": {
+            "do_sample": false,
+            "repetition_penalty": 1.05,
+            "max_new_tokens": 1024
+          },
+          "BF16": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 88.54,
+            "som_pct": 87.5,
+            "trunc_pct": 11.46,
+            "rep_loop_pct": 6.25,
+            "avg_tokens": 367.9,
+            "median_tokens": 309.0,
+            "p95_tokens": 1024,
+            "n_ast_valid": 85,
+            "avg_tokens_valid_only": 282.9,
+            "median_tokens_valid_only": 286,
+            "avg_code_lines": 9.13,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.0,
+            "avg_api_calls": 9.13,
+            "avg_nonbuiltin_calls": 9.13,
+            "avg_motion_calls": 7.91,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                458
+              ],
+              [
+                "live.unproject",
+                104
+              ],
+              [
+                "robot.gripper",
+                97
+              ],
+              [
+                "robot.wait",
+                60
+              ],
+              [
+                "robot.patch_impedance",
+                52
+              ],
+              [
+                "robot.patch_intercept",
+                5
+              ]
+            ]
+          },
+          "W4_NF4_g64": {
+            "n": 96,
+            "xml_pct": 100.0,
+            "ast_pct": 97.92,
+            "som_pct": 96.88,
+            "trunc_pct": 2.08,
+            "rep_loop_pct": 2.08,
+            "avg_tokens": 173.4,
+            "median_tokens": 142.0,
+            "p95_tokens": 252,
+            "n_ast_valid": 94,
+            "avg_tokens_valid_only": 155.3,
+            "median_tokens_valid_only": 140.0,
+            "avg_code_lines": 5.67,
+            "avg_comment_lines": 0.0,
+            "avg_outside_code_chars": 55.0,
+            "avg_api_calls": 5.67,
+            "avg_nonbuiltin_calls": 5.67,
+            "avg_motion_calls": 4.66,
+            "avg_perception_calls": 0.0,
+            "top_api_calls": [
+              [
+                "robot.goto",
+                205
+              ],
+              [
+                "robot.gripper",
+                133
+              ],
+              [
+                "live.unproject",
+                95
+              ],
+              [
+                "robot.wait",
+                74
+              ],
+              [
+                "robot.patch_impedance",
+                15
+              ],
+              [
+                "robot.patch_intercept",
+                11
+              ]
+            ]
+          },
+          "paired_bf16_vs_nf4": {
+            "n_tasks": 96,
+            "both_valid_pct": 86.46,
+            "bf16_only_pct": 2.08,
+            "nf4_only_pct": 11.46,
+            "neither_valid_pct": 0.0,
+            "bf16_truncated_but_nf4_valid_count": 11,
+            "n_both_valid": 83,
+            "som_id_exact_match_pct": 49.4,
+            "som_id_exact_match_nonempty_pct": 49.4,
+            "som_id_jaccard": 0.5602,
+            "motion_call_ratio_mean": 0.835,
+            "motion_call_ratio_median": 0.625,
+            "code_line_ratio_mean": 0.799,
+            "code_line_ratio_median": 0.667,
+            "comment_line_ratio_median": null,
+            "token_ratio_median": 0.625,
+            "paired_bf16_avg_motion_calls": 7.92,
+            "paired_nf4_avg_motion_calls": 4.57,
+            "paired_bf16_avg_code_lines": 9.14,
+            "paired_nf4_avg_code_lines": 5.58,
+            "paired_bf16_avg_comment_lines": 0.0,
+            "paired_nf4_avg_comment_lines": 0.0
+          }
+        }
+      }
+    }
+  }
+}

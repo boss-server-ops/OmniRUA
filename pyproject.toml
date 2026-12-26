@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uniduplex"
+version = "0.1.0"
+description = "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+keywords = [
+  "embodied-ai",
+  "robotics",
+  "full-duplex",
+  "native-audio",
+  "vision-language-models",
+  "early-exit",
+  "kv-cache",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.4.0",
+  "transformers>=4.52.0",
+  "safetensors>=0.4.5",
+  "numpy>=1.24.0",
+  "Pillow>=10.0.0",
+  "soundfile>=0.12.1",
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "pydantic>=2.7.0",
+]
+
+[project.optional-dependencies]
+fast = [
+  "flash-linear-attention==0.6.2",
+  "causal-conv1d>=1.4.0",
+]
+quant = [
+  "bitsandbytes>=0.45.0",
+  "accelerate>=1.0.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]
+
+[project.scripts]
+uniduplex-serve = "uniduplex.server:main"
+
+[tool.setuptools.packages.find]
+include = ["uniduplex*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

@@ -1,0 +1,240 @@
+{
+  "experiment": "remedy_pack2_audio_v3b",
+  "zero_leakage_verified": true,
+  "jobs": {
+    "uniduplex_9b_bilingual_v3b": "job-lwwhnu8awr",
+    "uniduplex_27b_bilingual_v3b": "job-hwra3m9o20"
+  },
+  "recipe": {
+    "warm_start": "p3b_audio_{9b,27b}_stage01_bilingual_v2",
+    "audio_expert_lora_rank": 32,
+    "token_gated_zero_reg": true,
+    "epochs": 3,
+    "lr_9b": {
+      "lora": 2e-05,
+      "bridge": 1.8e-05,
+      "gate": 0.00025
+    },
+    "lr_27b": {
+      "lora": 1.5e-05,
+      "bridge": 1.2e-05,
+      "gate": 0.0002
+    },
+    "train_mixture_total": 5666,
+    "train_mixture_breakdown": {
+      "en_robot_clean": 1644,
+      "en_robot_noisy_5_15dB": 822,
+      "zh_robot_xiangqi_clean_plus_noisy": 320,
+      "zh_chat_negatives_clean_plus_noisy_1.5x_ee_weight": 180,
+      "en_robot_silence": 800,
+      "noise_negatives": 500,
+      "bilingual_chat_negatives": 400,
+      "bilingual_asr_librispeech_aishell": 1000
+    },
+    "test_splits_used_in_training": 0
+  },
+  "uniduplex_9b_bilingual_v3b": {
+    "tag": "uniduplex_9b_bilingual_v3b",
+    "ckpt": "p3b_audio_9b_stage01_bilingual_v3b",
+    "lora_r": 32,
+    "zero_reg_max_abs_diff": 0.0,
+    "vram_gb": 20.63,
+    "asr": {
+      "EN_test_clean": 11.25,
+      "EN_test_other": 15.77,
+      "ZH_AISHELL1_test": 22.31,
+      "EN_SNR10dB": 14.29,
+      "EN_SNR5dB": 17.99,
+      "ZH_SNR10dB": 21.25,
+      "ZH_SNR5dB": 29.53
+    },
+    "robot": {
+      "en_robot_clean": {
+        "f1_pct": 84.95,
+        "ee_rec_pct": 100.0,
+        "n": 44
+      },
+      "en_robot_10dB": {
+        "f1_pct": 84.58,
+        "ee_rec_pct": 100.0,
+        "n": 44
+      },
+      "zh_robot_clean": {
+        "ee_rec_pct": 100.0,
+        "ee_fpr_pct": 0.0,
+        "gen_rec_pct": 100.0,
+        "gen_fpr_pct": 0.0,
+        "kw_pct": 80.0,
+        "n_urg": 20,
+        "n_chat": 10
+      },
+      "zh_robot_10dB": {
+        "ee_rec_pct": 100.0,
+        "ee_fpr_pct": 0.0,
+        "gen_rec_pct": 100.0,
+        "gen_fpr_pct": 0.0,
+        "kw_pct": 85.0,
+        "n_urg": 20,
+        "n_chat": 10
+      },
+      "zh_xq_clean": {
+        "ee_rec_pct": 96.88,
+        "ee_fpr_pct": 0.0,
+        "gen_rec_pct": 96.88,
+        "gen_fpr_pct": 0.0,
+        "kw_pct": 75.0,
+        "n_urg": 32,
+        "n_chat": 16
+      },
+      "zh_xq_10dB": {
+        "ee_rec_pct": 96.88,
+        "ee_fpr_pct": 0.0,
+        "gen_rec_pct": 90.62,
+        "gen_fpr_pct": 0.0,
+        "kw_pct": 62.5,
+        "n_urg": 32,
+        "n_chat": 16
+      }
+    },
+    "noise_fpr_100": "0/100",
+    "robodojo42": {
+      "ckpt": "p3b_audio_9b_stage01_bilingual_v3b",
+      "n_tasks": 42,
+      "tau_vis": 0.7,
+      "conditions": {
+        "static": {
+          "N": 42,
+          "calls": 420,
+          "bargein_recall": null,
+          "chat_hit_rate": null,
+          "fpr_1frame": "1/420 (0.24%)",
+          "fpr_2frame_debounce": "0/420 (0.0%)",
+          "p50_ms": 73.1,
+          "mean_ms": 79.0
+        },
+        "human_bargein": {
+          "N": 42,
+          "calls": 210,
+          "bargein_recall": 1.0,
+          "chat_hit_rate": null,
+          "fpr_1frame": "1/210 (0.48%)",
+          "fpr_2frame_debounce": "0/210 (0.0%)",
+          "p50_ms": 57.5,
+          "mean_ms": 59.3
+        },
+        "human_distractor": {
+          "N": 42,
+          "calls": 420,
+          "bargein_recall": null,
+          "chat_hit_rate": 1.0,
+          "fpr_1frame": "1/420 (0.24%)",
+          "fpr_2frame_debounce": "0/420 (0.0%)",
+          "p50_ms": 73.8,
+          "mean_ms": 73.3
+        }
+      }
+    }
+  },
+  "uniduplex_27b_bilingual_v3b": {
+    "tag": "uniduplex_27b_bilingual_v3b",
+    "ckpt": "p3b_audio_27b_stage01_bilingual_v3b",
+    "lora_r": 32,
+    "zero_reg_max_abs_diff": 0.0,
+    "vram_gb": 54.52,
+    "asr": {
+      "EN_test_clean": 8.26,
+      "EN_test_other": 12.1,
+      "ZH_AISHELL1_test": 15.59,
+      "EN_SNR10dB": 11.4,
+      "EN_SNR5dB": 13.32,
+      "ZH_SNR10dB": 13.89,
+      "ZH_SNR5dB": 19.5
+    },
+    "robot": {
+      "en_robot_clean": {
+        "f1_pct": 93.18,
+        "ee_rec_pct": 100.0,
+        "n": 44
+      },
+      "en_robot_10dB": {
+        "f1_pct": 94.16,
+        "ee_rec_pct": 100.0,
+        "n": 44
+      },
+      "zh_robot_clean": {
+        "ee_rec_pct": 100.0,
+        "ee_fpr_pct": 0.0,
+        "gen_rec_pct": 100.0,
+        "gen_fpr_pct": 0.0,
+        "kw_pct": 95.0,
+        "n_urg": 20,
+        "n_chat": 10
+      },
+      "zh_robot_10dB": {
+        "ee_rec_pct": 100.0,
+        "ee_fpr_pct": 0.0,
+        "gen_rec_pct": 100.0,
+        "gen_fpr_pct": 0.0,
+        "kw_pct": 95.0,
+        "n_urg": 20,
+        "n_chat": 10
+      },
+      "zh_xq_clean": {
+        "ee_rec_pct": 100.0,
+        "ee_fpr_pct": 6.25,
+        "gen_rec_pct": 100.0,
+        "gen_fpr_pct": 6.25,
+        "kw_pct": 100.0,
+        "n_urg": 32,
+        "n_chat": 16
+      },
+      "zh_xq_10dB": {
+        "ee_rec_pct": 96.88,
+        "ee_fpr_pct": 0.0,
+        "gen_rec_pct": 90.62,
+        "gen_fpr_pct": 6.25,
+        "kw_pct": 84.38,
+        "n_urg": 32,
+        "n_chat": 16
+      }
+    },
+    "noise_fpr_100": "0/100",
+    "robodojo42": {
+      "ckpt": "p3b_audio_27b_stage01_bilingual_v3b",
+      "n_tasks": 42,
+      "tau_vis": 0.7,
+      "conditions": {
+        "static": {
+          "N": 42,
+          "calls": 420,
+          "bargein_recall": null,
+          "chat_hit_rate": null,
+          "fpr_1frame": "4/420 (0.95%)",
+          "fpr_2frame_debounce": "0/420 (0.0%)",
+          "p50_ms": 88.1,
+          "mean_ms": 101.8
+        },
+        "human_bargein": {
+          "N": 42,
+          "calls": 210,
+          "bargein_recall": 1.0,
+          "chat_hit_rate": null,
+          "fpr_1frame": "3/210 (1.43%)",
+          "fpr_2frame_debounce": "0/210 (0.0%)",
+          "p50_ms": 73.5,
+          "mean_ms": 76.3
+        },
+        "human_distractor": {
+          "N": 42,
+          "calls": 420,
+          "bargein_recall": null,
+          "chat_hit_rate": 1.0,
+          "fpr_1frame": "3/420 (0.71%)",
+          "fpr_2frame_debounce": "0/420 (0.0%)",
+          "p50_ms": 89.3,
+          "mean_ms": 96.1
+        }
+      }
+    }
+  }
+}
