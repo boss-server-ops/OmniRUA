@@ -8,16 +8,15 @@
 
 <sup>1</sup>The Hong Kong University of Science and Technology (Guangzhou) &nbsp;&middot;&nbsp; <sup>2</sup>OneRobotics
 
+[![arXiv:2612.45239](https://img.shields.io/badge/arXiv-2612.45239-b31b1b.svg)](https://arxiv.org/abs/2612.45239)
 [![Project Page](https://img.shields.io/badge/Project%20Page-OmniRUA--Page-1f514c.svg)](https://boss-server-ops.github.io/OmniRUA-Page/)
 [![Hugging Face 9B](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-OmniRUA--9B-b07c06.svg)](https://huggingface.co/heart666888/OmniRUA-9B)
 [![Hugging Face 27B](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-OmniRUA--27B-b07c06.svg)](https://huggingface.co/heart666888/OmniRUA-27B)
-[![arXiv:2612.45239](https://img.shields.io/badge/arXiv-2612.45239-b31b1b.svg)](https://arxiv.org/abs/2612.45239)
-[![Project Page](https://img.shields.io/badge/Project-Page-1f514c.svg)](https://boss-server-ops.github.io/OmniRUA-Page/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-1f514c.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-2c5b78.svg)](pyproject.toml)
 
 
-[**Project Page**](https://boss-server-ops.github.io/OmniRUA-Page/) &middot; [**Real-Robot Demos**](#real-robot-full-duplex-demos-10-uncut-1-rtx-5090) &middot; [**Models (HF)**](https://huggingface.co/heart666888/OmniRUA-9B) &middot; [**Architecture**](#architecture--three-state-invariants) &middot; [**Results**](#key-verified-results)
+[**Paper (arXiv)**](https://arxiv.org/abs/2612.45239) &middot; [**Project Page**](https://boss-server-ops.github.io/OmniRUA-Page/) &middot; [**Real-Robot Demos**](#real-robot-full-duplex-demos-10-uncut-1-rtx-5090) &middot; [**Models (HF)**](https://huggingface.co/heart666888/OmniRUA-9B) &middot; [**Architecture**](#architecture--three-state-invariants) &middot; [**Results**](#key-verified-results)
 
 </div>
 
