@@ -11,6 +11,8 @@
 [![Project Page](https://img.shields.io/badge/Project%20Page-OmniRUA--Page-1f514c.svg)](https://boss-server-ops.github.io/OmniRUA-Page/)
 [![Hugging Face 9B](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-OmniRUA--9B-b07c06.svg)](https://huggingface.co/heart666888/OmniRUA-9B)
 [![Hugging Face 27B](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-OmniRUA--27B-b07c06.svg)](https://huggingface.co/heart666888/OmniRUA-27B)
+[![arXiv:2612.45239](https://img.shields.io/badge/arXiv-2612.45239-b31b1b.svg)](https://arxiv.org/abs/2612.45239)
+[![Project Page](https://img.shields.io/badge/Project-Page-1f514c.svg)](https://boss-server-ops.github.io/OmniRUA-Page/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-1f514c.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-2c5b78.svg)](pyproject.toml)
 
@@ -300,10 +302,13 @@ OmniRUA/
 
 ```bibtex
 @misc{zhu2026omnirua,
-  title  = {OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents},
-  author = {Zhu, Yixiang and Xu, Chenxi and Xu, Jiangtao and Jiang, Yonghan and Wu, Ruilong and Hu, Yusong and Chen, Xinyu},
-  year   = {2026},
-  url    = {https://github.com/boss-server-ops/OmniRUA}
+  title         = {OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents},
+  author        = {Zhu, Yixiang and Xu, Chenxi and Xu, Jiangtao and Jiang, Yonghan and Wu, Ruilong and Hu, Yusong and Chen, Xinyu},
+  year          = {2026},
+  eprint        = {2612.45239},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.45239}
 }
 ```
 
