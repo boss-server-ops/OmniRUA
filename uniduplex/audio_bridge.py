@@ -104,8 +104,17 @@ class CTCAudioBridge(nn.Module):
         lm_head_weight: torch.Tensor,
         embed_weight: torch.Tensor,
         out_dtype: torch.dtype = torch.bfloat16,
+        soft_keep_tau: float | None = None,
+        dedup_conf: float = 0.70,
+        max_tokens: int = 160,
     ) -> tuple[torch.Tensor, list[int]]:
-        """Build Layer-0 audio token embeddings and greedy CTC token IDs."""
+        """Build Layer-0 audio token embeddings and greedy CTC token IDs.
+
+        When ``soft_keep_tau`` is provided (e.g., ``0.15``), retains all frames
+        whose non-blank probability ``1 - p_blank`` exceeds ``soft_keep_tau``
+        (with high-confidence consecutive duplicate collapse), matching Section 3.2
+        of the OmniRUA paper. When ``None``, falls back to argmax CTC deduplication.
+        """
         h = F.gelu(self.in_proj(self.in_norm(audio_features.float())))
         h = F.gelu(self.up_conv(h.transpose(0, 1).unsqueeze(0))).transpose(1, 2)
         h = self.out_norm(self.encoder(h)).squeeze(0)
@@ -119,6 +128,45 @@ class CTCAudioBridge(nn.Module):
         soft_lex = torch.matmul(probs[:, :vocab_size].to(embed_weight.dtype), embed_weight).float()
         acoust_res = self.acoust_fc2(F.gelu(self.acoust_fc1(h)))
         frame_emb = soft_lex * self.lex_scale + acoust_res
+
+        if soft_keep_tau is not None:
+            p_non_blank = (1.0 - probs[:, vocab_size]).cpu().tolist()
+            top_p_t, top_id_t = probs[:, :vocab_size].max(dim=-1)
+            top_p = top_p_t.cpu().tolist()
+            top_id_list = top_id_t.cpu().tolist()
+            keep_soft: list[int] = []
+            ctc_ids: list[int] = []
+            prev_conf_id = -1
+            prev_ctc_id = -1
+            for ti in range(len(p_non_blank)):
+                pnb = p_non_blank[ti]
+                pid = top_id_list[ti]
+                conf = top_p[ti]
+                if pnb > soft_keep_tau:
+                    if not (conf > dedup_conf and pid == prev_conf_id):
+                        keep_soft.append(ti)
+                        prev_conf_id = pid if conf > dedup_conf else -1
+                else:
+                    prev_conf_id = -1
+                if pnb > 0.45:
+                    if pid != prev_ctc_id:
+                        ctc_ids.append(pid)
+                        prev_ctc_id = pid
+                else:
+                    prev_ctc_id = -1
+            if len(keep_soft) >= 1:
+                if len(keep_soft) > max_tokens:
+                    idx_sub = np.linspace(0, len(keep_soft) - 1, max_tokens).round().astype(int).tolist()
+                    keep_soft = [keep_soft[i] for i in idx_sub]
+                idx = torch.tensor(keep_soft, device=frame_emb.device, dtype=torch.long)
+                out_emb = frame_emb[idx]
+                if not ctc_ids:
+                    ctc_ids = [top_id_list[keep_soft[0]]]
+            else:
+                step = max(1, frame_emb.shape[0] // 4)
+                out_emb = frame_emb[::step][:8]
+                ctc_ids = []
+            return out_emb.to(out_dtype), ctc_ids
 
         pred_ids = ctc_logits.argmax(dim=-1)
         keep: list[int] = []

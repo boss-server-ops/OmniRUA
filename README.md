@@ -223,6 +223,9 @@ uniduplex-serve --host 127.0.0.1 --port 7065
 | `/visual_ground` | `POST` | Zero-shot normalized `[0..1000]` 2D object localization |
 | `/session/turn` | `POST` | Full-duplex audio (`wav_b64`) or text (`text`) turn (wakeup/early-exit gate + visual-grounded Deep Pass + Tier-1 memory) |
 | `/session/turn_stream` | `POST` | Single-RTT SSE audio (`wav_b64`) or text (`text`) turn: emits leading `event: fast_gate` (~11 ms, audio only) -> `event: gate` (~60 ms) -> `event: reply` -> `event: done` |
+| `/audio/fast_gate` | `POST` | ~8–15 ms Stage-1 acoustic `fast_gate` + raw CTC probe (zero LLM forward) for 200 ms sliding-window mid-utterance barge-in |
+| `/audio/native_plan` | `POST` | Single-pass continuous-audio planning: splices `CTCAudioBridge` embeddings (`ae`) directly into custom system/user prompts (`native_nolora`, `native_prefill_lora`, or `native_full`) with optional regex constraint |
+| `/v1/constrained_plan` | `POST` | Low-latency non-thinking greedy multimodal planning & foreground visual-condition verification (`AudioExpertLoRA=False`, optional `xgrammar` regex) |
 | `/session/event` | `POST` | Record silent frames, closed-loop events, or Interrupt KV Rollback truncation |
 | `/session/reset` | `POST` | Reset Tiered-KV session state and Spatial Top-8 visual anchors |
 | `/v1/chat/completions` | `POST` | OpenAI-compatible S2 multi-turn multimodal planner with $O(1)$ visual-frame eviction (`max_visual_frames=8`) and non-greedy sampling (`temperature=0.6, top_p=0.95` default on 9B BF16) |
@@ -239,6 +242,9 @@ python examples/realtime_duplex_loop.py --mock
 
 # Run the subsecond voice-triggered fast-path offline
 python examples/subsecond_voice_loop.py --dry-run
+
+# Run the hardware-agnostic streaming mic + 200 ms barge-in + visual-watcher client offline
+python examples/live_mic_duplex_client.py --mock
 ```
 
 ### Reproducing Evaluation & Zero-GPU Paper Audit Verification
@@ -265,10 +271,11 @@ OmniRUA/
 ├── docs/
 │   └── REAL_ROBOT_GUIDE.md     # Single-GPU real-robot deployment & tuning guide
 ├── examples/
-│   ├── quickstart_client.py    # 1-minute zero-hardware 5-endpoint smoke test
-│   ├── mic_vad_feeder.py       # Zero-dep ALSA 48k->16k anti-aliased & sounddevice RMS-VAD feeders
-│   ├── realtime_duplex_loop.py # Dual-thread RobotAdapter + SSE + visual_rejected recovery + --mic
-│   └── subsecond_voice_loop.py # Subsecond voice loop + Top8VDeltaSceneCache
+│   ├── quickstart_client.py       # 1-minute zero-hardware 5-endpoint smoke test
+│   ├── mic_vad_feeder.py          # Zero-dep ALSA 48k->16k anti-aliased & sounddevice RMS-VAD feeders
+│   ├── live_mic_duplex_client.py  # Hardware-agnostic 200 ms barge-in, /audio/native_plan & visual-condition watcher
+│   ├── realtime_duplex_loop.py    # Dual-thread RobotAdapter + SSE + visual_rejected recovery + --mic
+│   └── subsecond_voice_loop.py    # Subsecond voice loop + Top8VDeltaSceneCache
 ├── experiments/
 │   ├── README.md               # Paper-to-code evaluation & verification matrix (Tables 1-4, Figs. 1-3)
 │   ├── verify_paper_numbers.py # Zero-GPU verifier asserting all paper & audit JSON numbers
@@ -288,8 +295,9 @@ OmniRUA/
 │   ├── test_p0_fixes.py        # CPU unit tests for grounding, GUI guardrail & S2 compaction
 │   ├── test_plug_and_play.py   # CPU unit tests for SSE streaming, homophone guard & examples
 │   ├── test_fast_gate_sse.py   # CPU unit tests for leading ~11 ms fast_gate SSE & zero duplicate forward
-│   ├── test_reproducibility.py # CPU unit tests for stateful_deltanet & verify_paper_numbers
-│   └── test_duplex_and_vad.py  # CPU unit tests for dual-thread halt, visual_rejected recovery, VAD & heads_sha256
+│   ├── test_reproducibility.py    # CPU unit tests for stateful_deltanet & verify_paper_numbers
+│   ├── test_duplex_and_vad.py     # CPU unit tests for dual-thread halt, visual_rejected recovery, VAD & heads_sha256
+│   └── test_native_streaming_api.py # CPU unit tests for /audio/fast_gate, /audio/native_plan, /v1/constrained_plan & live_mic_duplex_client
 ├── pyproject.toml
 ├── requirements.txt
 └── LICENSE

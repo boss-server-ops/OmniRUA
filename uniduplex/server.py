@@ -15,7 +15,7 @@ import os
 import time
 from collections.abc import Iterator
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 import torch
 import uvicorn
@@ -81,6 +81,35 @@ class SessionEventReq(BaseModel):
     bargein_truncate_tokens: int = 0
 
 
+class FastGateReq(BaseModel):
+    """~8-15 ms Stage-1 acoustic fast_gate + optional raw CTC probe (zero LLM forward)."""
+
+    wav_b64: str
+    include_ctc: bool = True
+
+
+class NativeAudioPlanReq(BaseModel):
+    """Single-pass continuous-audio planning directly into any custom system/user prompt."""
+
+    wav_b64: str
+    system_prompt: str = ""
+    user_prefix: str = ""
+    user_suffix: str = ""
+    images_b64: list[str] = []
+    mode: Literal["native_nolora", "native_prefill_lora", "native_full"] = "native_nolora"
+    max_tokens: int = 120
+    structured_outputs: dict[str, Any] | None = None
+
+
+class ConstrainedPlanReq(BaseModel):
+    """Low-latency non-thinking greedy multimodal planning / foreground visual-condition check."""
+
+    messages: list[dict[str, Any]]
+    max_tokens: int = 144
+    enable_thinking: bool = False
+    structured_outputs: dict[str, Any] | None = None
+
+
 class ChatCompletionReq(BaseModel):
     """OpenAI-compatible /v1/chat/completions request with S2 visual-eviction & sampling controls.
 
@@ -136,6 +165,9 @@ def health() -> dict[str, Any]:
             "Gear2_GUIGuardrail",
             "S2_TieredKV_VisualEviction",
             "SessionTurnSSEStream",
+            "FastGateProbe",
+            "NativeAudioPlan",
+            "ConstrainedPlan",
         ],
         "audio_thresholds": {
             "audio_fast_thresh": eng.config.audio_fast_thresh if eng else DEFAULT_AUDIO_FAST_THRESH,
@@ -242,6 +274,46 @@ def session_turn_stream(req: SessionTurnReq) -> StreamingResponse:
         _event_gen(),
         media_type="text/event-stream",
         headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
+    )
+
+
+@app.post("/audio/fast_gate")
+def audio_fast_gate(req: FastGateReq) -> dict[str, Any]:
+    """~8-15 ms Stage-1 acoustic fast_gate probe (zero LLM forward) for 200 ms mid-utterance barge-in."""
+    if not (req.wav_b64 or "").strip():
+        raise HTTPException(status_code=400, detail="'wav_b64' (16 kHz audio) must be provided.")
+    return _require_engine().fast_audio_gate(req.wav_b64, include_ctc=req.include_ctc)
+
+
+@app.post("/audio/native_plan")
+def audio_native_plan(req: NativeAudioPlanReq) -> dict[str, Any]:
+    """Single-pass continuous-audio planning splicing CTCAudioBridge embeddings into custom prompts."""
+    if not (req.wav_b64 or "").strip():
+        raise HTTPException(status_code=400, detail="'wav_b64' (16 kHz audio) must be provided.")
+    regex = (req.structured_outputs or {}).get("regex")
+    return _require_engine().native_audio_plan(
+        req.wav_b64,
+        system_prompt=req.system_prompt,
+        user_prefix=req.user_prefix,
+        user_suffix=req.user_suffix,
+        images_b64=req.images_b64,
+        mode=req.mode,
+        max_tokens=req.max_tokens,
+        regex=regex,
+    )
+
+
+@app.post("/v1/constrained_plan")
+def constrained_plan(req: ConstrainedPlanReq) -> dict[str, Any]:
+    """Low-latency non-thinking greedy multimodal planning & visual-condition verification."""
+    if not req.messages:
+        raise HTTPException(status_code=400, detail="'messages' must be non-empty.")
+    regex = (req.structured_outputs or {}).get("regex")
+    return _require_engine().constrained_plan(
+        req.messages,
+        max_tokens=req.max_tokens,
+        regex=regex,
+        enable_thinking=req.enable_thinking,
     )
 
 
