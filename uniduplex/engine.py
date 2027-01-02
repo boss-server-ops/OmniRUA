@@ -542,6 +542,8 @@ class UniDuplexConfig:
 class UniDuplexEngine:
     """Single-model native-audio full-duplex embodied inference engine."""
 
+    _session_epoch: int = 0
+
     def __init__(self, config: UniDuplexConfig) -> None:
         self.config = config
         self.device = torch.device(config.device)
@@ -825,9 +827,11 @@ class UniDuplexEngine:
         return hf_msgs, pils
 
     def session_reset(self) -> dict[str, int | bool]:
-        """Reset Tiered-KV episodic memory and Spatial Top-8 visual anchor state."""
-        self.vdelta.reset()
-        return self.memory.reset()
+        """Invalidate suspended turns and reset Tiered-KV memory and visual anchors."""
+        with self._get_infer_lock():
+            self._session_epoch += 1
+            self.vdelta.reset()
+            return self.memory.reset()
 
     def session_add_frames(
         self,
@@ -1525,6 +1529,7 @@ class UniDuplexEngine:
         yields ``('fast_gate', ...)`` outside the inference lock; Stage-2 then reuses the
         Stage-1 ``audio_tower`` features (zero duplicate audio forward) to emit ``('gate', ...)``
         (~60 ms), followed by optional Gear-2 ``('reply', ...)`` and ``('done', ...)``.
+        A session reset between stages ends the stream with a cancelled ``done`` instead.
         """
         has_wav = bool((wav_b64 or "").strip())
         has_text = bool((text or "").strip())
@@ -1532,8 +1537,10 @@ class UniDuplexEngine:
         if not has_wav and not has_text:
             raise ValueError("Either 'wav_b64' or 'text' must be provided.")
 
+        cancelled = {"cancelled": True, "reason": "session_reset"}
         if has_wav:
             with self._get_infer_lock():
+                epoch = self._session_epoch
                 stage1 = self._run_fast_audio_gate_unlocked(
                     wav_b64=wav_b64,
                     n_silent_frames_since_last=n_silent_frames_since_last,
@@ -1551,33 +1558,9 @@ class UniDuplexEngine:
                     "t_fast_ms": round(float(stage1["t_fast_ms"]), 2),
                 },
             )
-            with self._get_infer_lock():
-                gate = self._run_semantic_audio_gate_unlocked(
-                    stage1,
-                    images_b64=img_list,
-                    exec_state=exec_state,
-                )
-                if force_preempt is not None:
-                    gate["acoustic_preempt"] = bool(force_preempt)
-                will_generate = bool(generate and (gate["acoustic_preempt"] or bool(gate["ctc_txt"])))
-                gate_payload = {
-                    "input_mode": str(gate.get("input_mode", "audio")),
-                    "p_fast": round(float(gate["p_fast"]), 4),
-                    "p_audio_ee": round(float(gate["p_ee"]), 4),
-                    "p_ee": round(float(gate["p_ee"]), 4),
-                    "preempt": bool(gate["acoustic_preempt"]),
-                    "acoustic_preempt": bool(gate["acoustic_preempt"]),
-                    "homophone_guarded": bool(gate["homophone_guarded"]),
-                    "ctc_transcript": str(gate["ctc_txt"]),
-                    "ctc_txt": str(gate["ctc_txt"]),
-                    "t_fast_ms": round(float(gate["t_fast_ms"]), 2),
-                    "t_audio_ee_ms": round(float(gate["t_ee_ms"]), 2),
-                    "gate_ms": round(float(gate["gate_ms"]), 2),
-                    "will_generate": will_generate,
-                    "kv_stats": self.memory.stats(),
-                }
-        else:
-            with self._get_infer_lock():
+        with self._get_infer_lock():
+            if not has_wav:
+                epoch = self._session_epoch
                 gate = self._run_text_gate_unlocked(
                     text=text,
                     images_b64=img_list,
@@ -1586,9 +1569,20 @@ class UniDuplexEngine:
                     bargein_truncate_tokens=bargein_truncate_tokens,
                     force_preempt=force_preempt,
                 )
+            elif epoch != self._session_epoch:
+                gate = None
+            else:
+                gate = self._run_semantic_audio_gate_unlocked(
+                    stage1,
+                    images_b64=img_list,
+                    exec_state=exec_state,
+                )
+                if force_preempt is not None:
+                    gate["acoustic_preempt"] = bool(force_preempt)
+            if gate is not None:
                 will_generate = bool(generate and (gate["acoustic_preempt"] or bool(gate["ctc_txt"])))
                 gate_payload = {
-                    "input_mode": str(gate.get("input_mode", "text")),
+                    "input_mode": str(gate.get("input_mode", "audio" if has_wav else "text")),
                     "p_fast": round(float(gate["p_fast"]), 4),
                     "p_audio_ee": round(float(gate["p_ee"]), 4),
                     "p_ee": round(float(gate["p_ee"]), 4),
@@ -1603,18 +1597,27 @@ class UniDuplexEngine:
                     "will_generate": will_generate,
                     "kv_stats": self.memory.stats(),
                 }
+        if gate is None:
+            yield ("done", cancelled)
+            return
         # Yield gate outside lock so robot client receives semantic confirmation / E-stop immediately
         yield ("gate", gate_payload)
 
         with self._get_infer_lock():
-            final_res = self._finalize_audio_turn(
-                gate,
-                exec_state=exec_state,
-                generate=generate,
-                max_new_tokens=max_new_tokens,
-                record_to_tier1=record_to_tier1,
-            )
+            if epoch != self._session_epoch:
+                final_res = None
+            else:
+                final_res = self._finalize_audio_turn(
+                    gate,
+                    exec_state=exec_state,
+                    generate=generate,
+                    max_new_tokens=max_new_tokens,
+                    record_to_tier1=record_to_tier1,
+                )
 
+        if final_res is None:
+            yield ("done", cancelled)
+            return
         if will_generate:
             yield (
                 "reply",
@@ -1629,6 +1632,9 @@ class UniDuplexEngine:
                     "t_gen_ms": final_res["t_gen_ms"],
                 },
             )
+            with self._get_infer_lock():
+                if epoch != self._session_epoch:
+                    final_res = cancelled
         yield ("done", final_res)
 
     @torch.no_grad()

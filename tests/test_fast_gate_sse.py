@@ -18,6 +18,7 @@ from tests.test_plug_and_play import (
     _make_b64_wav,
     _make_stub_engine,
 )
+from uniduplex.visual_delta import SpatialTop8VisualDelta
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -115,6 +116,31 @@ def test_fast_gate_sse_sequence_generate_true_and_false_single_audio_tower_call(
     )
     assert counts["calls"] == 1
     assert res["preempt"] is True
+
+
+@pytest.mark.parametrize("after", ["fast_gate", "gate", "reply", "text_gate"])
+def test_session_reset_cancels_suspended_turn(after: str) -> None:
+    eng, _, vlm, _ = _make_stub_engine(["old reply"], ctc_text="old request")
+    _attach_stage1_stage2_mocks(eng, force_fast_preempt=True)
+    eng.vdelta = SpatialTop8VisualDelta(hidden_size=eng.H)
+    if after == "text_gate":
+        stream = eng.session_turn_stream(text="old request")
+        after = "gate"
+    else:
+        stream = eng.session_turn_stream(wav_b64=_make_b64_wav())
+    for event, _ in stream:
+        if event == after:
+            break
+    assert event == after
+    calls = len(vlm.generate_calls)
+
+    eng.session_reset()
+    eng.session_add_frames(event_note="new episode")
+    history = list(eng.memory.tier1_history)
+    remaining = list(stream)
+    assert eng.memory.tier1_history == history
+    assert len(vlm.generate_calls) == calls
+    assert remaining == [("done", {"cancelled": True, "reason": "session_reset"})]
 
 
 def test_fast_gate_threshold_behavior_above_and_below() -> None:
