@@ -575,6 +575,14 @@ class FullDuplexCoordinator:
                 exec_state=exec_state,
                 on_gate_preempt=_on_gate,
             )
+            if done_res.get("cancelled"):
+                # A reset is neither a visual rejection nor permission to replan.
+                self.stop_event.set()
+                if not gate_fired:
+                    self.cancel_event.set()
+                    self.robot.estop("audio_turn_cancelled")
+                self.ledger.add_event(f"[TURN_CANCELLED] {done_res.get('reason')}")
+                return
             visual_rejected = bool(done_res.get("visual_rejected", False))
             grounded_preempt = bool(done_res.get("grounded_preempt", done_res.get("preempt", False)))
             ctc_txt = str(done_res.get("ctc_transcript", "")).strip()
@@ -666,6 +674,8 @@ class FullDuplexCoordinator:
         self.start_monitor()
         try:
             for step in range(max_steps):
+                if self.stop_event.is_set():
+                    break
                 if resume_action is not None:
                     action = resume_action
                     resume_action = None
@@ -683,13 +693,14 @@ class FullDuplexCoordinator:
                 if on_step_start is not None:
                     on_step_start(step, action)
                 print(f"[Step {step}] action={json.dumps(action, ensure_ascii=False)}")
-                if action.get("action") == "done":
+                if self.stop_event.is_set() or action.get("action") == "done":
                     break
 
                 exec_res = self.robot.execute_action(action, cancel_event=self.cancel_event)
                 if exec_res.get("interrupted"):
                     # Wait for SSE stream `reply`/`done` to finalize visual_rejected vs grounded_preempt
-                    self._resolution_ready.wait(timeout=10.0)
+                    if not self._resolution_ready.wait(timeout=10.0) or self.stop_event.is_set():
+                        break
                     with self._state_lock:
                         outcome = self._last_interrupt_outcome
                         source = self._last_preempt_source

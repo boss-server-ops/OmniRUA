@@ -168,6 +168,40 @@ def test_visual_rejected_clears_estop_and_resumes_prior_goal() -> None:
     assert any("[VISUAL_REJECT]" in entry for entry in summary["ledger_entries"])
 
 
+@pytest.mark.parametrize("gate_fired", [True, False])
+@pytest.mark.parametrize("during_action", [True, False])
+def test_session_reset_does_not_resume_or_replan(gate_fired: bool, during_action: bool) -> None:
+    rdl = _load_example("realtime_duplex_loop.py", "uniduplex_ex_reset")
+
+    class Robot(rdl.MockRobotAdapter):
+        def execute_action(self, *args: Any, **kwargs: Any) -> dict[str, Any]:
+            assert during_action, "Dispatched an action after cancellation"
+            coord._handle_audio_clip("mock", "picking")
+            return super().execute_action(*args, **kwargs)
+
+    robot = Robot(objects=["red_block"], step_duration_s=0)
+    client = rdl._MockDryRunClient(
+        audio_script=[
+            {
+                "gate": {"preempt": gate_fired},
+                "reply_delay_s": 0,
+                "done": {"cancelled": True, "reason": "session_reset"},
+            }
+        ]
+    )
+    coord = rdl.FullDuplexCoordinator(robot, client)
+
+    def _on_step(step: int, _action: dict[str, Any]) -> None:
+        if step == 0 and not during_action:
+            coord._handle_audio_clip("mock", "picking")
+
+    summary = coord.run_episode(max_steps=3, on_step_start=_on_step)
+    assert summary["steps"] == 1
+    assert summary["telemetry"]["already_placed"] == {}
+    assert coord.cancel_event.is_set() and robot.estopped
+    assert robot.clear_estop_events == robot.clear_camera_view_calls == 0
+
+
 # ---------------------------------------------------------------------------
 # 3. MicVADFeeder Deterministic CPU Tests
 # ---------------------------------------------------------------------------

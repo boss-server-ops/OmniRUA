@@ -108,7 +108,8 @@ All threshold flags can also be configured individually via CLI or `UNIDUPLEX_*`
      - Single HTTP call, zero duplicate `audio_tower` or image preprocessing.
      - **`event: fast_gate`** (16 kHz audio turns only, **~11 ms**): emitted immediately after Stage-1 `FAST_AUD_GATE` with `p_fast`, `fast_preempt`, `preempt`, `t_fast_ms` so latency-critical arms can trigger early mid-air E-stop before Stage-2 finishes (100% backward-compatible: existing clients ignoring `fast_gate` continue working unchanged).
      - **`event: gate`** (~60 ms): semantic Stage-2 `AUDIO_EE` confirmation + `ctc_txt` + `preempt` / `homophone_guarded` (reusing Stage-1 `audio_tower` features with zero duplicate forward).
-     - **`event: reply`** + **`event: done`** follow only when speech is non-empty or `preempt=True` (empty silence/background noise skips Gear-2 at `0 ms` overhead).
+     - **`event: reply`** is optional (empty silence/background noise skips Gear-2). **`event: done`** ends the turn even when there is no reply.
+     - If `/session/reset` runs between events, the old stream ends with `event: done` and `{"cancelled": true, "reason": "session_reset"}` instead of a turn result. Check `cancelled` before interpreting `preempt` or `visual_rejected`. The duplex example ends the episode and leaves the stop latched.
 2. **Camera Input**:
    - Gear-1 `/visual_shadow` and Gear-2 audio turns resize frames to `336×252` RGB JPEG (`quality=85`) for ~30–39 Hz monitoring.
    - S2 `/v1/chat/completions` automatically boosts `image_processor.max_pixels` to `307,200` (`640×480`) during S2 planning and restores it in `finally:` so Gear-1 speed is unaffected.
